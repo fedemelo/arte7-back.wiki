@@ -1,6 +1,6 @@
 # Entregables por semana
 
-## Semana 1:
+## Semana 1
 
 ### [Lanzamiento de la iteración 1](Lanzamiento_iteración_1)
 
