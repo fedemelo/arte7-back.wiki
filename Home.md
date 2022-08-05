@@ -58,7 +58,7 @@
 ## Semana 13
 
 - [Asignación componentes](AsignacionComponentes)
-- [Implementación componentes](AsignacionComponentes)
+- [Implementación componentes](ImplementacionComponentes)
 
 ## Semana 14
 
