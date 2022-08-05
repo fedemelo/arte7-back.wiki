@@ -1,6 +1,7 @@
 >Incluya acá la presentación individual de la propuesta de proyecto del curso
 
-### Integrante 1
-### Integrante 2
-### Integrante ...
-### Integrante n
+### 1. <<Nombre integrante>>
+### 1. <<Nombre integrante>>
+### 3. <<Nombre integrante>>
+### 4. <<Nombre integrante>>
+### 4. <<Nombre integrante>>
