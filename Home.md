@@ -40,7 +40,7 @@
 
 ## Semana 6
 
-### [Listado de usarios, credenciales y permisos](Seguridad)
+### [Listado de usarios, credenciales y permisos por endpoint](Seguridad)
 
 ### [Retroalimentación](Retroalimentacion_6)
 
