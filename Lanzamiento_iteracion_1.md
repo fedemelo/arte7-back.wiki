@@ -18,7 +18,7 @@
 | ----- | ----------- | ----------- |
 | R1    |             |             |
 | R2    |             |             |
-| R2    |             |             |
+| R...  |             |             |
 | Rn    |             |             |
 
 \*Algunas categorías son comunicación, puntualidad, colaboración, calidad del trabajo.
