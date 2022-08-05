@@ -9,3 +9,11 @@ Incluir acá la imagen del prototipo de la página principal de la aplicación p
 ### Prototipo de <<nombre integrante 3>>
 
 Incluir acá la imagen del prototipo de la página principal de la aplicación propuesto por el integrante 3.
+
+### Prototipo de <<nombre integrante 4>>
+
+Incluir acá la imagen del prototipo de la página principal de la aplicación propuesto por el integrante 4.
+
+### Prototipo de <<nombre integrante 5>>
+
+Incluir acá la imagen del prototipo de la página principal de la aplicación propuesto por el integrante 5.
