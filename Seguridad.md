@@ -1,6 +1,6 @@
 >Diligencie la tabla a continuación
 
-|Usuario |Contraseña |Endpoint |Permisos sobre el endpoint|
-|---|---|
-|admin|admin|Todos|Todos|
-|...|...|...|...| 
+| Usuario |Contraseña | Endpoint | Permisos sobre el endpoint |
+| --- | --- |
+| admin | admin | Todos | Todos |
+| ... | ... | ... | ... | 
