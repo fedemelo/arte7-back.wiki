@@ -2,7 +2,6 @@
 
 |Integrante|Entidad o asociación asignada|
 |-----|-----|
-|Integrate 1| ... |
-|Integrate 2| ... |
-|Integrate 3| ... |
-|-----|-----|
+|Integrante 1| ... |
+|Integrante 2| ... |
+|Integrante 3| ... |
