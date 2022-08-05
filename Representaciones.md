@@ -1,1 +1,0 @@
->Incluya acá una captura de pantalla del modelo con las representaciones (básicas y detalladas).

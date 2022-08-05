@@ -2,54 +2,74 @@
 
 ## Semana 1
 
-### [Lanzamiento de la iteración 1](Lanzamiento_iteracion_1)
-
-### [Retroalimentación](Retroalimentacion_1)
+- [Propuesta individual del proyecto del curso](PropuestaIndividual)
+- [Propuesta consolidada del proyecto del curso](PropuestaConsolidada)
+- [Lanzamiento iteración 1](LanzamientoIt1)
 
 ## Semana 2
 
-### [Modelo conceptual individual](Modelo_conceptual_individual)
-
-### [Modelo conceptual consolidado](Modelo_conceptual_consolidado)
-
-### [Video explicando decisiones de diseño](Video)
-
-### [Retroalimentación](Retroalimentacion_2)
+- [Modelo conceptual individual](ModeloConceptualIndividual)
+- [Modelo conceptual consolidado](ModeloConceptualConsolidado)
+- [Video explicando decisiones de diseño](VideoDecisiones)
 
 ## Semana 3
 
-### [Documentación del API](Documentacion)
-
-### [Modelo de las representaciones](Representaciones)
-
-### [Retroalimentación](Retroalimentacion_3)
+- [Asignación de entidades y asociaciones](AsignacionEntidades)
 
 ## Semana 4
 
-### [Asignación implementación entidades y asociaciones](Asignar_implementacion)
-
-### [Retrospectiva iteración 1](Retrospectiva_DAKI)
-
-### [Retroalimentación](Retroalimentacion_4)
+- [Diseño y documentación del diseño del API](DisenoDocumentacionAPI)
 
 ## Semana 5
 
-### [Lanzamiento iteración 2](Lanzamiento_iteracion_2)
-
-### [Retroalimentación](Retroalimentacion_5)
+- [Implementación entidades](EnlaceEntidades)
 
 ## Semana 6
 
-### [Listado de usarios, credenciales y permisos por endpoint](Seguridad)
-
-### [Retroalimentación](Retroalimentacion_6)
+- [Implementación lógica y pruebas unitarias](EnlaceLogicaPruebas)
 
 ## Semana 7
 
-### [Retroalimentación](Retroalimentacion_7)
+- [Implementación API y pruebas del API](EnlaceAPIPruebas)
 
 ## Semana 8
 
-### [Retrospectiva estrella de mar iteración 2](Retrospectiva_starfish)
+- [Implementación seguridad y desempeño](SeguridadDesempeno)
+- [Retrospectiva iteracíón 1](Retrospectiva1)
 
-### [Presentación final](Presentacion_final)
+## Semana 9
+
+- [Lanzamiento iteración 2](LanzamientoIt2)
+- [Prototipo interfaz individual](PrototipoUIIndividual)
+- [Prototipo interfaz consolidado](PrototipoUIConsolidado)
+
+## Semana 10
+
+- [Evaluación de usabilidad](EvaluacionUsabilidad)
+
+## Semana 11
+
+- [Evaluación de accesibilidad](EvaluacionAccesiblidad)
+
+## Semana 12
+
+- [Evaluación de internacionalización](EvaluacionI18N)
+
+## Semana 13
+
+- [Asignación componentes](AsignacionComponentes)
+- [Implementación componentes](AsignacionComponentes)
+
+## Semana 14
+
+- [Implementación listados y detalles](ListadosDetalles)
+
+## Semana 15
+
+- [Implementación rutas y navegación](RutasNavegación)
+
+## Semana 16
+
+- [Implementación PWA](PWA)
+- [Presentación final](PresentaciónFinal)
+- [Retrospectiva iteración 2](Retrospectiva2)
