@@ -2,23 +2,51 @@
 
 ## Semana 1
 
-### [Lanzamiento de la iteración 1](Lanzamiento_iteración_1)
+### [Lanzamiento de la iteración 1](Lanzamiento_iteracion_1)
+
+### [Retroalimentación](Retroalimentacion_1)
 
 ## Semana 2
 
-### [Historias de usuario](Historias_de_usuario)
+### [Modelo conceptual individual](Modelo_conceptual_individual)
 
-### [Prototipos individuales de la página principal de la aplicación](Prototipos_individuales)
+### [Modelo conceptual consolidado](Modelo_conceptual_consolidado)
 
-### [Prototipo consolidado de la página principal de la aplicación](Prototipo_consolidado)
+### [Video explicando decisiones de diseño](Video)
+
+### [Retroalimentación](Retroalimentacion_2)
+
+## Semana 3
+
+### [Documentación del API](Documentacion)
+
+### [Modelo de las representaciones](Representaciones)
+
+### [Retroalimentación](Retroalimentacion_3)
+
+## Semana 4
+
+### [Asignación implementación entidades y asociaciones](Asignar_implementacion)
+
+### [Retrospectiva iteración 1](Retrospectiva_1)
+
+### [Retroalimentación](Retroalimentacion_4)
 
 ## Semana 5
 
-### [Retrospectiva DAKI iteración 1](Retrospectiva_DAKI)
+### [Lanzamiento iteración 2](Lanzamiento_iteracion_2)
+
+### [Retroalimentación](Retroalimentacion_5)
 
 ## Semana 6
 
-### [Lanzamiento de la iteración 2](Lanzamiento_iteración_2)
+### [Listado de usarios, credenciales y permisos](Seguridad)
+
+### [Retroalimentación](Retroalimentacion_6)
+
+## Semana 7
+
+### [Retroalimentación](Retroalimentacion_7)
 
 ## Semana 8
 
