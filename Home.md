@@ -28,7 +28,7 @@
 
 ### [Asignación implementación entidades y asociaciones](Asignar_implementacion)
 
-### [Retrospectiva iteración 1](Retrospectiva_1)
+### [Retrospectiva iteración 1](Retrospectiva_DAKI)
 
 ### [Retroalimentación](Retroalimentacion_4)
 
