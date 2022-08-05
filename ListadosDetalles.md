@@ -1,0 +1,1 @@
+>Incluya acá el enlace al repositorio front que apunte a la implementación de listados y detalles
