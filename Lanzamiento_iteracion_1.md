@@ -1,3 +1,5 @@
+>Diligencie este formato correspondiente al lanzamiento de la iteración 1.
+
 ## Sobre el equipo
 
 | Nombre | Horario de reuniones |
