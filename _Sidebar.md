@@ -2,6 +2,7 @@
 
 - [Lanzamiento de la iteración 1](Lanzamiento_iteracion_1)
 - [Retroalimentación semana 1](Retroalimentacion_1)
+* * *
 - [Modelo conceptual individual](Modelo_conceptual_individual)
 - [Modelo conceptual consolidado](Modelo_conceptual_consolidado)
 - [Video explicando decisiones de diseño](Video)
