@@ -9,7 +9,7 @@
 | ...    | ...          | ...          | ...          |
 | HU_NN  | Nombre HU_01 | Integrante Y | Integrante Z |
 
-> Por cada historia de usuario incluya este formato de detalle
+> Por cada historia de usuario que haya definido en la lista anterior incluya este formato de detalle
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
