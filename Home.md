@@ -77,4 +77,4 @@
 ## Semana 16
 
 - [Release final](s16_releaseFinal)
-- [Retrospectiva iteración 2](s16_retrospectiva2.md)
+- [Retrospectiva iteración 2](s16_retrospectiva2)
