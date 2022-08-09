@@ -1,11 +1,5 @@
 >Diligencie este formato correspondiente al lanzamiento de la iteración 2.
 
-## Sobre el equipo
-
-| Nombre | Horario de reuniones |
-| ------ | -------------------- |
-|        |                      |
-
 ## Conformación
 
 | Apellidos | Nombres | Correo @uniandes | Usuario de GitHub | ¿Líder? |
