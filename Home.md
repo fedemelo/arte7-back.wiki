@@ -4,8 +4,8 @@
 
 ### Semana 2
 
-- [Historias de usuario definidas, detalladas y revisadas](semana02/s2_historias)
-- [Lanzamiento ciclo 1](semana02/s2_lanzamientoCiclo1)
+- [Historias de usuario definidas, detalladas y revisadas](semana02/s2_historias.md)
+- [Lanzamiento ciclo 1](semana02/s2_lanzamientoCiclo1.md)
 
 ### Semana 3
 
