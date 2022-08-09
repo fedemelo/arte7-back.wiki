@@ -2,3 +2,7 @@
 
 | Nombre de la entidad o asociación | Responsable de la implementacíon | Observaciones |
 | --------------------------------- | -------------------------------- | ------------- |
+|Entidad o asociacion 1 |Integrante 1 ||
+|Entidad o asociacion 2|Integrante 2 ||
+|Entidad o asociacion ...|Integrante ... ||
+|Entidad o asociacion n|Integrante n ||
