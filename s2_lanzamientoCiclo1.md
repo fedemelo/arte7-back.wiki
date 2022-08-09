@@ -1,12 +1,6 @@
 > Diligencie este formato correspondiente al lanzamiento de la iteración 1. Tome como referencia esta [guía de lanzamiento](s2_guiaLanzamiento)
 
-## Sobre el equipo
-
-| Nombre | Horario de reuniones |
-| ------ | -------------------- |
-|        |                      |
-
-## Conformación
+## Conformación del equipo
 
 | Apellidos | Nombres | Correo @uniandes | Usuario de GitHub | ¿Líder? |
 | --------- | ------- | ---------------- | ----------------- | ------- |
