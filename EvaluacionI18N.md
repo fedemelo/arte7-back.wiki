@@ -1,1 +1,0 @@
->Incluya acá la evaluación de la internacionalización del prototipo

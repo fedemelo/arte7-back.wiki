@@ -1,1 +1,0 @@
->Incluya acá la evaluación de la usabilidad del prototipo

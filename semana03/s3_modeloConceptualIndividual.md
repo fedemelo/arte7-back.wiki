@@ -8,8 +8,6 @@
 
 ### Modelo conceptual integrante 2 [nombre]
 
-### Modelo conceptual integrante 3 [nombre]
+### Modelo conceptual integrante ... [nombre]
 
-### Modelo conceptual integrante 4 [nombre]
-
-### Modelo conceptual integrante 5 [nombre]
+### Modelo conceptual integrante n [nombre]

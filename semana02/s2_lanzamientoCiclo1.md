@@ -1,4 +1,4 @@
->Diligencie este formato correspondiente al lanzamiento de la iteración 1. Tome como referencia esta [guía de lanzamiento](GuiaLanzamiento)
+> Diligencie este formato correspondiente al lanzamiento de la iteración 1. Tome como referencia esta [guía de lanzamiento](s2_guiaLanzamiento)
 
 ## Sobre el equipo
 

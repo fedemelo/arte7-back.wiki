@@ -1,1 +1,0 @@
->Documente acá la distribución de los componentes para ser implementados
