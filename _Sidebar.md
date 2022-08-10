@@ -1,91 +1,102 @@
 ### Menú
 
-* * * 
-#### Semana 1
+---
 
-- [Propuesta individual del proyecto del curso](PropuestaIndividual)
-- [Propuesta consolidada del proyecto del curso](PropuestaConsolidada)
-- [Lanzamiento iteración 1](LanzamientoIt1)
-
-* * *
 #### Semana 2
 
-- [Modelo conceptual individual](ModeloConceptualIndividual)
-- [Modelo conceptual consolidado](ModeloConceptualConsolidado)
-- [Video explicando decisiones de diseño](VideoDecisiones)
+- [Historias de usuario definidas, detalladas y revisadas](s2_historias)
+- [Lanzamiento ciclo 1](s2_lanzamientoCiclo1)
 
-* * * 
+---
+
 #### Semana 3
 
-- [Asignación de entidades y asociaciones](AsignacionEntidades)
+- [Modelo conceptual individual](s3_modeloConceptualIndividual)
+- [Modelo conceptual consolidado](s3_modeloConceptualConsolidado)
+- [Video explicando decisiones de diseño](s3_videoDecisiones)
 
-* * * 
+---
+
 #### Semana 4
 
-- [Diseño y documentación del diseño del API](DisenoDocumentacionAPI)
+- [Modelo de entidades](s4_modeloEntidades)
+- [Asignación de entidades y asociaciones para implementar](s4_asignacionEntidades)
+- [Release inicial iteración 1](s4_releaseIniciaIt1)
 
-* * * 
+---
+
 #### Semana 5
 
-- [Implementación entidades](EnlaceEntidades)
+- [Release final iteración 1](s5_releaseFinalIt1)
 
-* * * 
+---
+
 #### Semana 6
 
-- [Implementación lógica y pruebas unitarias](EnlaceLogicaPruebas)
+- [Documentación operaciones POST y GET](s6_documentacionAPI)
 
-* * * 
+---
+
 #### Semana 7
 
-- [Implementación API y pruebas del API](EnlaceAPIPruebas)
+- [Documentación operaciones PUT y DELETE](s7_documentacionAPI)
 
-* * * 
+---
+
 #### Semana 8
 
-- [Implementación seguridad y desempeño](SeguridadDesempeno)
-- [Retrospectiva iteracíón 1](Retrospectiva1)
+- [Release ciclo 1](s8_releaseCiclo1)
+- [Retrospectiva ciclo 1](s8_retrospectiva1)
 
-* * * 
+---
+
 #### Semana 9
 
-- [Lanzamiento iteración 2](LanzamientoIt2)
-- [Prototipo interfaz individual](PrototipoUIIndividual)
-- [Prototipo interfaz consolidado](PrototipoUIConsolidado)
+- [Lanzamiento ciclo 2](s9_lanzamientoCiclo2)
+- [Taller HTML, CSS y Bootstrap](s9_tallerHCB)
 
-* * *
+---
+
 #### Semana 10
 
-- [Evaluación de usabilidad](EvaluacionUsabilidad)
+- [Taller TypeScript 1](s10_tallerTS1)
+- [Taller TypeScript 2](s10_tallerTS2)
 
-* * *
+---
+
 #### Semana 11
 
-- [Evaluación de accesibilidad](EvaluacionAccesiblidad)
+- [Taller Angular](s11_tallerAngular)
 
-* * *
+---
+
 #### Semana 12
 
-- [Evaluación de internacionalización](EvaluacionI18N)
+- [Implementación historias de usuario de listado de recursos](s12_listados)
 
-* * *
+---
+
 #### Semana 13
 
-- [Asignación componentes](AsignacionComponentes)
-- [Implementación componentes](ImplementacionComponentes)
+- [Implementación historias de usuario de detalle de recursos](s13_detalles)
+- [Release itearacioń 1](s13_releaseIt1)
 
-* * *
+---
+
 #### Semana 14
 
-- [Implementación listados y detalles](ListadosDetalles)
+- [Implementación rutas y navegación](s14_rutasNavegacion)
+- [Definición de riesgos](s14_riesgos)
 
-* * *
+---
+
 #### Semana 15
 
-- [Implementación rutas y navegación](RutasNavegación)
+- [Requisitos adicionales implementados](s15_requisitosAdicionales)
 
-* * *
+---
+
 #### Semana 16
 
-- [Implementación PWA](PWA)
-- [Presentación final](PresentaciónFinal)
-- [Retrospectiva iteración 2](Retrospectiva2)
+- [Release final](s16_releaseFinal)
+- [Retrospectiva iteración 2](s16_retrospectiva2)
