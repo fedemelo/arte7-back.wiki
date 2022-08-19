@@ -4,12 +4,12 @@
 
 | Apellidos | Nombres | Correo @uniandes | Usuario de GitHub | ¿Líder? |
 | --------- | ------- | ---------------- | ----------------- | ------- |
-|Melo Barrero|Federico|f.melo|fedemelo|Sí|
-|           |         |                  |                   |         |
-|           |         |                  |                   |         |
-|           |         |                  |                   |         |
-|           |         |                  |                   |         |
-|           |         |                  |                   |         |
+|Melo Barrero|Federico|f.melo|fedemelo|X|
+|Ruiz Giraldo|Mariana |m.ruizg|                   ||
+|Cuellar Argotty|Juan Esteban|                  |                   ||
+|García Eslava|Frank Worman|                  |                   ||
+|Ortega Medina|Juan Diego|                  |                   ||
+|Acuña Silva|Cristian Bernardo|                  |                   ||
 
 ## Reglas de funcionamiento
 
