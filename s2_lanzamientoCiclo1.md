@@ -15,7 +15,7 @@
 
 | Regla | Categoría\* | Descripción |
 | ----- | ----------- | ----------- |
-| R1    |             |Si un integrante presenta un imprevisto o una situación de fuerza mayor, debe avisar de forma inmediata. Si un integrante tiene esa situación, tendrá una penalidad sobre su nota que se decidirá democráticamente de acuerdo a la gravedad de la situación: a qué tanto afectó el trabajo grupal.|
+| R1    |             |Si un integrante presenta un imprevisto o una situación de fuerza mayor, debe avisar de forma inmediata o lo más pronto dentro de lo posible. Su trabajo será entonces redistribuido entre los demás integrantes del grupo.|
 | R2    |             |Se hace merge a develop. Sólo se sube a main cuando todos estamos felices. (Redactar bien).|
 | R...  |             |No se puede subir código sin comentarios ni con nombres esotéricos para las variables. Los integrantes tienen que comentar el código, no necesariamente explicándolo, pero estableciendo si es modificable o no y cuál es su propósito. Los nombres de las variables deben ser autoexplicativos. |
 | Rn    |             |El grupo tendrá fechas límite de entrega para las asignaciones que diferirán de las fechas límite de entrega establecidas para el curso. Si un integrante transgrede la fecha límite establecida, se le hace un llamado de atención y se establece una segunda fecha límite. Si la persona transgrede nuevamente la segunda fecha límite, el trabajo de ese individuo se redistribuirá entre los demás integrantes. La nota de la persona que no cumplió será de 0.|
