@@ -4,7 +4,7 @@
 
 | Apellidos | Nombres | Correo @uniandes | Usuario de GitHub | ¿Líder? |
 | --------- | ------- | ---------------- | ----------------- | ------- |
-|           |         |                  |                   |         |
+|Melo Barrero|Federico|f.melo|fedemelo|Sí|
 |           |         |                  |                   |         |
 |           |         |                  |                   |         |
 
