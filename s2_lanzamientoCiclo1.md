@@ -19,7 +19,7 @@
 | R2    |             |Se hace merge a develop. Sólo se sube a main cuando todos estamos felices. (Redactar bien).|
 | R...  |             |No se puede subir código sin comentarios ni con nombres esotéricos para las variables. Los integrantes tienen que comentar el código, no necesariamente explicándolo, pero estableciendo si es modificable o no y cuál es su propósito. Los nombres de las variables deben ser autoexplicativos. |
 | Rn    |             |El grupo tendrá fechas límite de entrega para las asignaciones que diferirán de las fechas límite de entrega establecidas para el curso. Si un integrante transgrede la fecha límite establecida, se le hace un llamado de atención y se establece una segunda fecha límite. Si la persona transgrede nuevamente la segunda fecha límite, el trabajo de ese individuo se redistribuirá entre los demás integrantes. La nota de la persona que no cumplió será de 0.|
-||||El grupo se reunirá todas las semanas como mínimo una noche. La hora y el día exacta de la reunión se definirán a la mejor conveniencia de todos los integrantes mediante el grupo de Whatsapp.|
-||||Comunicar si la carga es demasiada, si ya acabó. (Reredactar)|
+|Rn||El grupo se reunirá todas las semanas como mínimo una noche. La hora y el día exacta de la reunión se definirán a la mejor conveniencia de todos los integrantes mediante el grupo de Whatsapp.|
+|Rn||Comunicar si la carga es demasiada, si ya acabó. (Reredactar)|
 
 \*Algunas categorías son comunicación, puntualidad, colaboración, calidad del trabajo.
