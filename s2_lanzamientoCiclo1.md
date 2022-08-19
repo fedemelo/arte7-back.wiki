@@ -7,6 +7,9 @@
 |Melo Barrero|Federico|f.melo|fedemelo|Sí|
 |           |         |                  |                   |         |
 |           |         |                  |                   |         |
+|           |         |                  |                   |         |
+|           |         |                  |                   |         |
+|           |         |                  |                   |         |
 
 ## Reglas de funcionamiento
 
