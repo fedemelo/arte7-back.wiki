@@ -168,9 +168,13 @@
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_11                                         |
 | Nombre                    |Filtrar películas por sus datos|
-| Descripción               |Como cinéfilo quiero poder filtrar las películas de acuerdo a criterios como la fecha de estreno, el género, las disponibles en determinada plataforma y alfabéticamente para poder encontrar las películas con facilidad.|
-| Criterios de aceptación   | Criterio 1                                    |
-|||
+| Descripción               |Como cinéfilo quiero poder filtrar las películas de acuerdo a criterios como la fecha de estreno, el género, las disponibles en determinada plataforma de streaming ara poder encontrar las películas con facilidad.|
+| Criterios de aceptación| En la vista principal de la aplicación, en la parte superior izquierda, debe haber la posibilidad de abrir un menú en el que aparezcan filtros.|
+|| Los filtros por datos disponibles son: filtrar por fecha de estreno, filtrar por género, filtrar por plataforma de streaming.|
+|| Al dar clic en filtrar por fecha de estreno se despliega un mensaje que informa que se mostrarán únicamente las películas cuya fecha este no sea posterior a la ingresada, y se permite ingresar una fecha.|
+|| Al dar clic en filtrar por género, se muestra una lista de géneros que se pueden marcar para aplicar el filtro.|
+|| Al dar clic en filtrar por plataforma de streaming, se muestra una lista de plataformas de streaming que se pueden marcar para aplicar el filtro.|
+|| Los filtros no son excluyentes entre sí, se pueden marcar múltiples filtros a la vez.|
 ||La interfaz gráfica de la página debe ser capaz de adaptarse al tamaño del dispositivo en el que se encuentra y de ajustarse al tamaño de la ventana si el usuario lo modifica.|
 | Revisión criterios INVEST ||
 | `Independiente`| La HU se centra en la información particular de cada película. Es independiente de las demás y no necesita tener implementada otra HU|
