@@ -9,7 +9,7 @@
 |Cuellar Argotty|Juan Esteban|j.cuellara|iGotty||
 |García Eslava|Frank Worman|fw.garcia|Worfrank||
 |Ortega Medina|Juan Diego|j.ortegam|Juanchix||
-|Acuña Silva|Cristian Bernardo|cb.acuna|sracsi||
+|Acuña Silva|Cristian Bernardo|cb.acuna|cracsi||
 
 ## Reglas de funcionamiento
 
