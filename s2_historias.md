@@ -178,12 +178,13 @@
 || Los filtros no son excluyentes entre sí, se pueden marcar múltiples filtros a la vez.|
 ||La interfaz gráfica de la página debe ser capaz de adaptarse al tamaño del dispositivo en el que se encuentra y de ajustarse al tamaño de la ventana si el usuario lo modifica.|
 | Revisión criterios INVEST ||
-| `Independiente`| La HU se centra en la información particular de cada película. Es independiente de las demás y no necesita tener implementada otra HU|
-| `Negociable`| La forma en que se muestra la información de la película es negociable. Por ejemplo, si se quiere incluir imagenes de los actores o el año en el que se ganó cierto premio                                           |
-| `Valiosa`| Esta HU es de la más importante para la aplicación porque será la que le proporcionará información a los usuarios sobre las películas para que las vean.|
-| `Estimable`| Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana|
-| `Pequeña`| La HU tiene límites claros. Su alcance y duranción pueden ser evaluados|
-| `Testeable`| La HU se puede probar con facilidad a partir de datos específicos de una película, para verificar su despliegue|
+| `Independiente`| La historia de usuario requiere que exista la lista de películas, pero más allá de eso su nivel de acoplamiento es bajo, por lo que no es problemático. |
+| `Negociable`| La historia de usuario es negociable en tanto que los filtros que se tienen en la página pueden ser modificados, tanto se pueden añadir filtros como se pueden remover. Adicionalmente, se puede negociar añadir filtros a otras vistas de la página. |
+| `Valiosa`| Esta historia de usuario es valiosa en tanto que permite a los usuarios de la aplicación encontrar las películas con mayor facilidad. Por ejemplo, sirve a un usuario para encontrar una película de la que no conoce el nombre a partir de su género y de qué tan reciente es.  |
+| `Estimable`| La historia de usuario es estimable. Debido a que se deben aplicar múltiples filtros, que deben modificar el listado de películas que se muestra se estima el desarrollo de esta historia de usuario para una semana. |
+| `Pequeña`| la historia de usuario es pequeña en tanto que se enfoca únicamente en filtros por datos. Otros tipos de filtros como aquellos que son por popularidad y otras funcionalidades de búsqueda de películas se abarcan en otras historias de usuario. |
+| `Testeable`| la historia de usuario se puede probar haciendo uso de la funcionalidad y comprobando que después de la aplicación de cada filtro ninguna película de las que se muestra transgrede las opciones aplicadas por el usuario en el filtro.|
+
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
