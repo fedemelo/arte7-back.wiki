@@ -10,12 +10,12 @@
 | HU_04  | ...           | ...         | ...          |
 | HU_05  | ...           | ...         | ...          |
 | HU_06  | Barra de búsqueda actores y directores            | Frank Garcia         | ...          |
-| HU_07  |Conocer películas con participación de actor|Federico Melo| ...          |
+| HU_07  | Conocer películas con participación de actor| Federico Melo | ...          |
 | HU_08  | ...           | ...         | ...          |
-| HU_09  | ...           | ...         | ...          |
+| HU_09  | Ver reseñas           | Juan Diego Ortega         | ...          |
 | HU_10  | ...           | ...         | ...          |
-| HU_11  |Filtrar películas por datos de las películas|Federico Melo| ...          |
-| HU_12  | ...           | ...         | ...          |
+| HU_11  | Filtrar películas por datos de las películas| Federico Melo | ...          |
+| HU_12  | Filtrar películas por calidad y popularidad           | Juan Diego Ortega         | ...          |
 
 > Por cada historia de usuario que haya definido en la lista anterior incluya este formato de detalle
 
