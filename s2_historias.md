@@ -125,10 +125,10 @@
 | Nombre                    | Conocer películas con participación de actor                             |
 | Descripción               | Como cinéfilo quiero que al dar clic sobre la fotografía de un actor se despliegue el listado de películas en las que ha actuado para así poder ver su desarrollo actoral.
  |
-| Criterios de aceptación   | Criterio 1                                    |
-|                           | Criterio 2                                    |
-|                           | ...                                           |
-|                           | Criterio n                                    |
+| Criterios de aceptación   | En la página en la que se muestra la información del autor debe haber una fotografía en la parte superior derecha a la cual se pueda hacer click.  |
+|                           | Hacer click en la imagen del actor debe llevar a un listado de películas con un formato similar al de la vista principal.|
+|                           |En el listado de películas presentado deben exhibirse todas las películas que están en la base de datos de la página en las que el actor ha tenido alguna participación.|
+|                           |No deben encontrarse en el listado películas en las que el actor no haya tenido participación directa, es decir, tiempo en pantalla (o, en las películas animadas, voz).|
 | Mockup                    | _incluya acá la imagen del mockup_            |
 | Revisión criterios INVEST |                                               |
 
