@@ -25,9 +25,15 @@
 | Nombre                    | Ver listado de películas                                 |
 | Descripción               | Como cinéfilo quiero que al entrar a la vista principal de la aplicación pueda ver un listado de películas organizadas por popularidad con el propósito de conocer sugerencias de películas que están en tendencia. La popularidad se entiende como la cantidad de visitas que haya tenido la vista con el detalle sobre la película. |
 | Criterios de aceptación   | Al entrar a la página, el usuario debe ver un listado de al menos 5 películas organizadas por popularidad. Por cada película su póster y su nombre en español.|
-|                           | En caso de no haber ningún álbum, debe indicarse que hay 0 películas para mostrar. |
+|                           | En caso de no haber ninguna película, debe indicarse que hay 0 películas para mostrar. |
 | Mockup                    | _incluya acá la imagen del mockup_            |
 | Revisión criterios INVEST |                                               |
+|                           | Independiente                                    |
+|                           | Negociable                                           |
+|                           | Valiosa                                    |
+|                           | Estimable                                    |
+|                           | Pequeña                                    |
+|                           | Testeable                                    |
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
