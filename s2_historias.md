@@ -64,8 +64,9 @@
 | Nombre                    | Información de un actor                                  |
 | Descripción               | Yo como usuario me gustaría poder observar información del casting (Nombre, edad, películas más destacadas en las que ha participado, de acuerdo a la calificación y fotografía) de una película para poder estar al tanto de la carrera de un actor. |
 | Criterios de aceptación   | Cada una de las películas mostradas en el catálogo ofrecen alguna opción para visualizar el casting.                                 |
-|                           | La información debe ser presentada de manera clara al usuario (Con un buen contraste entre texto y fondo, se entiende al campo que pertenece la descripción.                                  |
-| Mockup                    | _incluya acá la imagen del mockup_            |
+|                           | La información debe ser presentada de manera clara al usuario, con un buen contraste entre texto y fondo, se entiende al campo que pertenece la descripción.                                  |
+| Mockup                    | ![Desktop - 1 (3)](https://user-images.githubusercontent.com/69653221/185754911-2036eaa7-822e-4f16-9285-ba382ef44220.png)|
+| Mockup (pagina actor)                  |![Desktop - 1 (4)](https://user-images.githubusercontent.com/69653221/185756433-a1c14b02-ef5b-4181-b0b9-c75bdc8800ea.png)|
 | Revisión criterios INVEST |                                               |
 
 | Item                      | Detalle                                       |
@@ -98,8 +99,8 @@
 | Nombre                    | Barra de búsqueda actores y directores                                  |
 | Descripción               | Yo como usuario quiero poder disponer de alguna herramienta, barra de búsqueda, que me permita consultar actores y directores por su nombre para acceder fácilmente a su información. |
 | Criterios de aceptación   | Disponer de la barra de búsqueda en la interfaz de usuario.                                    |
-|                           | La interfaz de usuario debe poder arrojar resultados que concuerden con los parámetros de búsqueda, nombre.                                 |
-| Mockup                    | _incluya acá la imagen del mockup_            |
+|                           | La interfaz de usuario debe poder arrojar resultados que concuerden con los parámetros de búsqueda, nombre.                                 
+| Mockup                    |![Desktop - 1 (2)](https://user-images.githubusercontent.com/69653221/185753586-df42227a-3025-4c26-b51a-5768b8fd0fac.png)|
 | Revisión criterios INVEST |                                               |
 
 | Item                      | Detalle                                       |
