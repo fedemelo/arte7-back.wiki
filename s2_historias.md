@@ -31,7 +31,7 @@
 | Mockup                    | _incluya acá la imagen del mockup_            |
 | Revisión criterios INVEST |                                               |
 | Independiente                           | La HU se centra en el listado de películas. Es independiente de las demás y no necesita tener implementada otra HU                                  |
-| Negociable                            | Los detalles que se muestran de cada película y la forma en que se muestran son negociables. Por ejemplo, si se quiere incluir la calificación o si se quiere mostrar solo el título en el idioma original. Por otro lado, la definición de popularidad también podría estar sujeta a cambios acordes al                                          |
+| Negociable                            | Los detalles que se muestran de cada película y la forma en que se muestran son negociables. Por ejemplo, si se quiere incluir la calificación o si se quiere mostrar solo el título en el idioma original. Por otro lado, la definición de popularidad también podría estar sujeta a cambios acordes al desarrollo del proyecto                                          |
 | Valiosa                            | Esta HU es de las más importantes para la aplicación porque será la página principal de la aplicación.                                   |
 | Estimable                           | Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana                                   |
 | Pequeña                           | La HU tiene límites claros. Su alcance y duranción pueden ser evaluados                                   |
@@ -42,12 +42,22 @@
 | Código                    | HU_02                                         |
 | Nombre                    | Consultar información sobre una película                                  |
 | Descripción               | Como usuario quiero que al dar clic a una película pueda conocer su nombre, su póster, sus géneros, su duración, sus directores, el país, un listado de sus actores principales, la fecha de estreno, sus nominaciones y premios, y enlace al trailer en YouTube. El país de la película se entiende como el país al que pertenece la compañía productora de la misma. Sus nominaciones y premios incluirán premios a    |
-| Criterios de aceptación   | Criterio 1                                    |
-|                           | Criterio 2                                    |
-|                           | ...                                           |
-|                           | Criterio n                                    |
+| Criterios de aceptación   | El nombre de la película debe estar en español, en el idioma original o en ambos                                    |
+|                           | Si la película tiene varios póster, se eligirá uno de ellos.                                    |
+|                           | Una pelicula puede tener más de un género y más de un director                                          |
+|                           | La duración debe estar en formato hh:mm                                    |
+|                           | El nombre del país debe estar escrito en inglés o español                                     |
+|                           | En el listado de actores principales pueden aparecer tantos como haya en la película. Además, no es necesario que aparezca una foto de los actores en esta lista                                     |
+|                           | Las nominaciones y premios pueden aparecer en la misma lista siempre y cuando se indique para caso si fue un premio o una nominación.                                     |
+|                           | Si la película no tiene un enlace al trailer en Youtube se debe informar al usuario de su inexistencia                                     |
 | Mockup                    | _incluya acá la imagen del mockup_            |
 | Revisión criterios INVEST |                                               |
+| Independiente                          | La HU se centra en la información particular de cada película. Es independiente de las demás y no necesita tener implementada otra HU                                  |
+| Negociable                            | La forma en que se muestra la información de la película es negociable. Por ejemplo, si se quiere incluir imagenes de los actores o el año en el que se ganó cierto premio                                           |
+| Valiosa                            | Esta HU es de la más importante para la aplicación porque será la que le proporcionará información a los usuarios sobre las películas para que las vean.                                   |
+| Estimable                           | Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana                                   |
+| Pequeña                           | La HU tiene límites claros. Su alcance y duranción pueden ser evaluados                                   |
+| Testeable                            | La HU se puede probar con facilidad a partir de datos específicos de una película, para verificar su despliegue                                  |
 
 
 
