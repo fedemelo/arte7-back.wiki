@@ -130,7 +130,13 @@
 |                           |No deben encontrarse en el listado películas en las que el actor no haya tenido participación directa, es decir, tiempo en pantalla (o, en las películas animadas, voz).|
 | Mockup (página actor)|![Desktop - 1 (4)](https://user-images.githubusercontent.com/69653221/185756433-a1c14b02-ef5b-4181-b0b9-c75bdc8800ea.png) |
 | Mockup (lista de películas)||
-| Revisión criterios INVEST |                                               |
+| Revisión criterios INVEST ||
+| `Independiente`                          | La HU se centra en la información particular de cada película. Es independiente de las demás y no necesita tener implementada otra HU                                  |
+| `Negociable`                         | La forma en que se muestra la información de la película es negociable. Por ejemplo, si se quiere incluir imagenes de los actores o el año en el que se ganó cierto premio                                           |
+| `Valiosa`                            | Esta HU es de la más importante para la aplicación porque será la que le proporcionará información a los usuarios sobre las películas para que las vean.                                   |
+| `Estimable`                           | Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana                                   |
+| `Pequeña`                           | La HU tiene límites claros. Su alcance y duranción pueden ser evaluados                                   |
+| `Testeable`                            | La HU se puede probar con facilidad a partir de datos específicos de una película, para verificar su despliegue                                  |
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
@@ -155,12 +161,7 @@
 |                           | Criterio n                                    |
 | Mockup                    | _incluya acá la imagen del mockup_            |
 | Revisión criterios INVEST |                                               |
-| Independiente                          | La HU se centra en la información particular de cada película. Es independiente de las demás y no necesita tener implementada otra HU                                  |
-| Negociable                            | La forma en que se muestra la información de la película es negociable. Por ejemplo, si se quiere incluir imagenes de los actores o el año en el que se ganó cierto premio                                           |
-| Valiosa                            | Esta HU es de la más importante para la aplicación porque será la que le proporcionará información a los usuarios sobre las películas para que las vean.                                   |
-| Estimable                           | Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana                                   |
-| Pequeña                           | La HU tiene límites claros. Su alcance y duranción pueden ser evaluados                                   |
-| Testeable                            | La HU se puede probar con facilidad a partir de datos específicos de una película, para verificar su despliegue                                  |
+
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
