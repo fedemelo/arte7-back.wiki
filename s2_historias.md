@@ -25,15 +25,17 @@
 | Nombre                    | Ver listado de películas                                 |
 | Descripción               | Como cinéfilo quiero que al entrar a la vista principal de la aplicación pueda ver un listado de películas organizadas por popularidad con el propósito de conocer sugerencias de películas que están en tendencia. La popularidad se entiende como la cantidad de visitas que haya tenido la vista con el detalle sobre la película. |
 | Criterios de aceptación   | Al entrar a la página, el usuario debe ver un listado de al menos 5 películas organizadas por popularidad. Por cada película su póster y su nombre en español.|
+|                           | Si una película no tiene póster, se debe poner un rectángulo de las mismas dimensiones de los demás poster en su lugar |
 |                           | En caso de no haber ninguna película, debe indicarse que hay 0 películas para mostrar. |
+|                           | La popularidad se medirá con un contador en las visitas de cada página del detalle de una película. Así, la película más popular es la que haya tenido más visitas en las últimas 24 horas |
 | Mockup                    | _incluya acá la imagen del mockup_            |
 | Revisión criterios INVEST |                                               |
-|                           | Independiente                                    |
-|                           | Negociable                                           |
-|                           | Valiosa                                    |
-|                           | Estimable                                    |
-|                           | Pequeña                                    |
-|                           | Testeable                                    |
+| Independiente                           | La HU se centra en el listado de películas. Es independiente de las demás y no necesita tener implementada otra HU                                  |
+| Negociable                            | Los detalles que se muestran de cada película y la forma en que se muestran son negociables. Por ejemplo, si se quiere incluir la calificación o si se quiere mostrar solo el título en el idioma original. Por otro lado, la definición de popularidad también podría estar sujeta a cambios acordes al                                          |
+| Valiosa                            | Esta HU es de las más importantes para la aplicación porque será la página principal de la aplicación.                                   |
+| Estimable                           | Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana                                   |
+| Pequeña                           | La HU tiene límites claros. Su alcance y duranción pueden ser evaluados                                   |
+| Testeable                            | La HU se puede probar con facilidad al dar un conjunto de datos de películas que incluyan su popularidad para comprobar su despliegue                                  |
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
