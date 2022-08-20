@@ -4,8 +4,8 @@
 
 | Código | Nombre       | Asignada a   | Revisada por |
 | ------ | ------------ | ------------ | ------------ |
-| HU_01  | Nombre HU_01 | Integrante A | Integrante B |
-| HU_02  | Nombre HU_01 | Integrante C | Integrante D |
+| HU_01  | Ver listado de películas | Mariana Ruiz | Integrante B |
+| HU_02  | Consultar información sobre una película | Mariana Ruiz | Integrante D |
 | HU_03  | Información de un actor           | Frank Garcia         | ...          |
 | HU_04  | ...           | ...         | ...          |
 | HU_05  | ...           | ...         | ...          |
