@@ -22,8 +22,8 @@
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_01                                         |
-| Nombre                    | Nombre HU_01                                  |
-| Descripción               | Como _rol_ quiero _objetivo_ para _beneficio_ |
+| Nombre                    | Ver listado de películas                                 |
+| Descripción               | Como cinéfilo quiero que al entrar a la vista principal de la aplicación pueda ver un listado de películas organizadas por popularidad con el propósito de conocer sugerencias de películas que están en tendencia. La popularidad se entiende como la cantidad de visitas que haya tenido la vista con el detalle sobre la película. |
 | Criterios de aceptación   | Criterio 1                                    |
 |                           | Criterio 2                                    |
 |                           | ...                                           |
@@ -34,9 +34,24 @@
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_02                                         |
+| Nombre                    | Consultar información sobre una película                                  |
+| Descripción               | Como usuario quiero que al dar clic a una película pueda conocer su nombre, su póster, sus géneros, su duración, sus directores, el país, un listado de sus actores principales, la fecha de estreno, sus nominaciones y premios, y enlace al trailer en YouTube. El país de la película se entiende como el país al que pertenece la compañía productora de la misma. Sus nominaciones y premios incluirán premios a    |
+| Criterios de aceptación   | Criterio 1                                    |
+|                           | Criterio 2                                    |
+|                           | ...                                           |
+|                           | Criterio n                                    |
+| Mockup                    | _incluya acá la imagen del mockup_            |
+| Revisión criterios INVEST |                                               |
+
+
+
+| Item                      | Detalle                                       |
+| ------------------------- | --------------------------------------------- |
+| Código                    | HU_02                                         |
 | Nombre                    | Nombre HU_01                                  |
 | Descripción               | Como _rol_ quiero _objetivo_ para _beneficio_ |
 | Criterios de aceptación   | Criterio 1                                    |
+|                           | Criterio 2                                |
 |                           | Criterio 2                                    |
 |                           | ...                                           |
 |                           | Criterio n                                    |
