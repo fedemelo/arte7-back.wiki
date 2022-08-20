@@ -111,20 +111,21 @@
 | Nombre                    | Conocer películas con participación de actor                             |
 | Descripción               | Como cinéfilo quiero que al dar clic sobre la fotografía de un actor se despliegue el listado de películas en las que ha actuado para así poder ver su desarrollo actoral. |
 | Criterios de aceptación   | En la página en la que se muestra la información del autor debe haber una fotografía en la parte superior derecha a la cual se pueda hacer click.  |
-|                           | Hacer click en la imagen del actor debe llevar a un listado de películas con un formato similar al de la vista principal.|
-|                           |En el listado de películas presentado deben exhibirse todas las películas que están en la base de datos de la página en las que el actor ha tenido alguna participación.|
-|                           |No deben encontrarse en el listado películas en las que el actor no haya tenido participación directa, es decir, tiempo en pantalla (o, en las películas animadas, voz).|
+|| Hacer click en la imagen del actor debe llevar a un listado de películas con un formato similar al de la vista principal.|
+||En el listado de películas presentado deben exhibirse todas las películas que están en la base de datos de la página en las que el actor ha tenido alguna participación.|
+||No deben encontrarse en el listado películas en las que el actor no haya tenido participación directa, es decir, tiempo en pantalla (o, en las películas animadas, voz).|
+||Debe informar al usuario de qué actor son las películas que están listadas mediante un bloque de texto.| 
 ||El usuario debe tener la posibilidad de regresar a la pantalla anterior a esta, en donde estaba la fotografía del actor.|
 ||La interfaz gráfica de la página debe ser capaz de adaptarse al tamaño del dispositivo en el que se encuentra y de ajustarse al tamaño de la ventana si el usuario lo modifica.|
 | Mockup (página actor)|![PeliculasDeAutor (2)](https://user-images.githubusercontent.com/88688814/185768795-bc194239-590c-4a8f-816a-ad06776638b4.png)|
 | Mockup (lista de películas)|![PeliculasDeAutor](https://user-images.githubusercontent.com/88688814/185768575-9984e67a-a81f-40b6-9449-5571e3a9b39d.png)|
 | Revisión criterios INVEST ||
-| `Independiente`                          | La HU se centra en la información particular de cada película. Es independiente de las demás y no necesita tener implementada otra HU                                  |
-| `Negociable`                         | La forma en que se muestra la información de la película es negociable. Por ejemplo, si se quiere incluir imagenes de los actores o el año en el que se ganó cierto premio                                           |
-| `Valiosa`                            | Esta HU es de la más importante para la aplicación porque será la que le proporcionará información a los usuarios sobre las películas para que las vean.                                   |
-| `Estimable`                           | Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana                                   |
-| `Pequeña`                           | La HU tiene límites claros. Su alcance y duranción pueden ser evaluados                                   |
-| `Testeable`                            | La HU se puede probar con facilidad a partir de datos específicos de una película, para verificar su despliegue                                  |
+| `Independiente`| La HU se centra en la información particular de cada película. Es independiente de las demás y no necesita tener implementada otra HU|
+| `Negociable`| La forma en que se muestra la información de la película es negociable. Por ejemplo, si se quiere incluir imagenes de los actores o el año en el que se ganó cierto premio                                           |
+| `Valiosa`| Esta HU es de la más importante para la aplicación porque será la que le proporcionará información a los usuarios sobre las películas para que las vean.|
+| `Estimable`| Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana|
+| `Pequeña`| La HU tiene límites claros. Su alcance y duranción pueden ser evaluados|
+| `Testeable`| La HU se puede probar con facilidad a partir de datos específicos de una película, para verificar su despliegue|
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
@@ -171,12 +172,13 @@
 | Criterios de aceptación   | Criterio 1                                    |
 |||
 ||La interfaz gráfica de la página debe ser capaz de adaptarse al tamaño del dispositivo en el que se encuentra y de ajustarse al tamaño de la ventana si el usuario lo modifica.|
-| Revisión criterios INVEST || `Independiente`                          | La HU se centra en la información particular de cada película. Es independiente de las demás y no necesita tener implementada otra HU                                  |
-| `Negociable`                         | La forma en que se muestra la información de la película es negociable. Por ejemplo, si se quiere incluir imagenes de los actores o el año en el que se ganó cierto premio                                           |
-| `Valiosa`                            | Esta HU es de la más importante para la aplicación porque será la que le proporcionará información a los usuarios sobre las películas para que las vean.                                   |
-| `Estimable`                           | Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana                                   |
-| `Pequeña`                           | La HU tiene límites claros. Su alcance y duranción pueden ser evaluados                                   |
-| `Testeable`                            | La HU se puede probar con facilidad a partir de datos específicos de una película, para verificar su despliegue                                  ||
+| Revisión criterios INVEST ||
+| `Independiente`| La HU se centra en la información particular de cada película. Es independiente de las demás y no necesita tener implementada otra HU|
+| `Negociable`| La forma en que se muestra la información de la película es negociable. Por ejemplo, si se quiere incluir imagenes de los actores o el año en el que se ganó cierto premio                                           |
+| `Valiosa`| Esta HU es de la más importante para la aplicación porque será la que le proporcionará información a los usuarios sobre las películas para que las vean.|
+| `Estimable`| Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana|
+| `Pequeña`| La HU tiene límites claros. Su alcance y duranción pueden ser evaluados|
+| `Testeable`| La HU se puede probar con facilidad a partir de datos específicos de una película, para verificar su despliegue|
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
