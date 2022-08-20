@@ -7,9 +7,15 @@
 | HU_01  | Nombre HU_01 | Integrante A | Integrante B |
 | HU_02  | Nombre HU_01 | Integrante C | Integrante D |
 | HU_03  | Información de un actor           | Frank Garcia         | ...          |
-| HU_03  | ...           | ...         | ...          |
+| HU_04  | ...           | ...         | ...          |
+| HU_05  | ...           | ...         | ...          |
 | HU_06  | Barra de búsqueda actores y directores            | Frank Garcia         | ...          |
-| HU_NN  | Nombre HU_01 | Integrante Y | Integrante Z |
+| HU_07  | ...           | ...         | ...          |
+| HU_08  | ...           | ...         | ...          |
+| HU_09  | ...           | ...         | ...          |
+| HU_10  | ...           | ...         | ...          |
+| HU_11  | ...           | ...         | ...          |
+| HU_12  | ...           | ...         | ...          |
 
 > Por cada historia de usuario que haya definido en la lista anterior incluya este formato de detalle
 
