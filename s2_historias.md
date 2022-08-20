@@ -114,7 +114,7 @@
 |                           | Hacer click en la imagen del actor debe llevar a un listado de películas con un formato similar al de la vista principal.|
 |                           |En el listado de películas presentado deben exhibirse todas las películas que están en la base de datos de la página en las que el actor ha tenido alguna participación.|
 |                           |No deben encontrarse en el listado películas en las que el actor no haya tenido participación directa, es decir, tiempo en pantalla (o, en las películas animadas, voz).|
-| Mockup (página actor)|![PeliculasDeAutor (1)](https://user-images.githubusercontent.com/88688814/185768772-d6cbcfae-1b97-4d13-9d91-1aa1479debd9.png)|
+| Mockup (página actor)|![PeliculasDeAutor (2)](https://user-images.githubusercontent.com/88688814/185768795-bc194239-590c-4a8f-816a-ad06776638b4.png)|
 | Mockup (lista de películas)|![PeliculasDeAutor](https://user-images.githubusercontent.com/88688814/185768575-9984e67a-a81f-40b6-9449-5571e3a9b39d.png)|
 | Revisión criterios INVEST ||
 | `Independiente`                          | La HU se centra en la información particular de cada película. Es independiente de las demás y no necesita tener implementada otra HU                                  |
