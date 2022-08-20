@@ -164,14 +164,19 @@
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_11                                         |
-| Nombre                    | Nombre HU_01                                  |
-| Descripción               | Como _rol_ quiero _objetivo_ para _beneficio_ |
+| Nombre                    |Filtrar películas por sus datos|
+| Descripción               |Como cinéfilo quiero poder filtrar las películas de acuerdo a criterios como la fecha de estreno, el género, las disponibles en determinada plataforma y alfabéticamente para poder encontrar las películas con facilidad.|
 | Criterios de aceptación   | Criterio 1                                    |
 |                           | Criterio 2                                    |
 |                           | ...                                           |
 |                           | Criterio n                                    |
 | Mockup                    | _incluya acá la imagen del mockup_            |
-| Revisión criterios INVEST |                                               |
+| Revisión criterios INVEST || `Independiente`                          | La HU se centra en la información particular de cada película. Es independiente de las demás y no necesita tener implementada otra HU                                  |
+| `Negociable`                         | La forma en que se muestra la información de la película es negociable. Por ejemplo, si se quiere incluir imagenes de los actores o el año en el que se ganó cierto premio                                           |
+| `Valiosa`                            | Esta HU es de la más importante para la aplicación porque será la que le proporcionará información a los usuarios sobre las películas para que las vean.                                   |
+| `Estimable`                           | Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana                                   |
+| `Pequeña`                           | La HU tiene límites claros. Su alcance y duranción pueden ser evaluados                                   |
+| `Testeable`                            | La HU se puede probar con facilidad a partir de datos específicos de una película, para verificar su despliegue                                  ||
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
