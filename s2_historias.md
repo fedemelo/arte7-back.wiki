@@ -149,7 +149,9 @@
 |                           | Criterio 2                                    |
 |                           | ...                                           |
 |                           | Criterio n                                    |
-| Mockup                    | https://            |
+| Mockup                    | 
+![Desktop - 1](https://user-images.githubusercontent.com/69549283/185770762-f44bd222-8358-4048-8059-526083b17a35.png)
+          |
 | Revisión criterios INVEST |                                               |
 
 
