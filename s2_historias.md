@@ -149,7 +149,7 @@
 |                           | Criterio 2                                    |
 |                           | ...                                           |
 |                           | Criterio n                                    |
-| Mockup                    | _incluya acá la imagen del mockup_            |
+| Mockup                    | ![](<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2Fq7HdUhWrrjRzh4O13trZpE%2FVista-principal%3Fnode-id%3D2%253A4%26scaling%3Dcontain%26page-id%3D0%253A1" allowfullscreen></iframe>)            |
 | Revisión criterios INVEST |                                               |
 
 
@@ -177,7 +177,7 @@
 || Al dar clic en filtrar por plataforma de streaming, se muestra una lista de plataformas de streaming que se pueden marcar para aplicar el filtro.|
 || Los filtros no son excluyentes entre sí, se pueden marcar múltiples filtros a la vez.|
 ||La interfaz gráfica de la página debe ser capaz de adaptarse al tamaño del dispositivo en el que se encuentra y de ajustarse al tamaño de la ventana si el usuario lo modifica.|
-|Mockup|![Filtros](https://user-images.githubusercontent.com/88688814/185770338-fce766d5-8377-44d2-821b-0489bfe7a8aa.png)|
+|Mockup||
 | Revisión criterios INVEST ||
 | `Independiente`| La historia de usuario requiere que exista la lista de películas, pero más allá de eso su nivel de acoplamiento es bajo, por lo que no es problemático. |
 | `Negociable`| La historia de usuario es negociable en tanto que los filtros que se tienen en la página pueden ser modificados, tanto se pueden añadir filtros como se pueden remover. Adicionalmente, se puede negociar añadir filtros a otras vistas de la página. |
