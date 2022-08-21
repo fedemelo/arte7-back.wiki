@@ -148,7 +148,6 @@
 |                           | -	Después de la búsqueda el usuario puede hacer click sobre la película de la cual desee conocer mas información sobre la película|                                    |
 |                           |-	Las películas se mostrarán con su póster |
 | Mockup    |![image](https://user-images.githubusercontent.com/78111224/185774589-90e5c0ab-5b85-49fc-b3a2-3c893c6df5ec.png)|
-
 | Revisión criterios INVEST |                                                  |
 |Independiente:| Esta historia de usuario no interfiere con ninguna otra historia de usuario |
 |Negociable:| Será negociable que tanta información de la película se mostrará al mostrar los resultados de la búsqueda. También podrá ser negociable el nivel de filtros aplicables a esta selección.|
