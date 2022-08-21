@@ -85,14 +85,20 @@
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_05                                         |
-| Nombre                    | Nombre HU_01                                  |
-| Descripción               | Como _rol_ quiero _objetivo_ para _beneficio_ |
-| Criterios de aceptación   | Criterio 1                                    |
-|                           | Criterio 2                                    |
-|                           | ...                                           |
-|                           | Criterio n                                    |
+| Nombre                    | Buscar película por título                                 |
+| Descripción               | Como usuario quiero que la aplicación tenga una barra de búsqueda en la que pueda buscar películas para poder conocer la información de una película de la que tenga curiosidad.  |
+| Criterios de aceptación   | Se muestran todas las películas que contengan la palabra buscada en su nombre                                    |
+|                           | -	Después de la búsqueda el usuario puede hacer click sobre la película de la cual desee conocer más información sobre la película                                  |
+|                           | -	Las películas se mostrarán con su póster |
 | Mockup                    | _incluya acá la imagen del mockup_            |
 | Revisión criterios INVEST |                                               |
+|Independiente:| Esta historia de usuario no interfiere con ninguna otra historia de usuario |
+|Negociable: |Será negociable que tanta información de la película se mostrará al mostrar los resultados de la búsqueda. También podrá ser negociable el nivel de filtros aplicables a esta selección.|
+|Valioso: |Debido a que la página está dirigida a personas amantes del cine y consideramos que es valioso para un amante del cine buscar una película en específico para observar su información|
+|Estimable:| Se estima que se puede lograr esta historia de usuario en una semana|
+|Pequeña:| Esta historia de usuario no requiere un gran número de líneas de código ni se vería afectada por demoras en otros aspectos de desarrollo por lo que consideramos que la tarea es pequeña.|
+|Testeable:| Se puede testear buscando nombres de películas y comprobando si efectivamente se muestran las películas buscadas|
+
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
