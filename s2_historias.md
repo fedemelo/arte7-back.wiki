@@ -8,10 +8,10 @@
 | HU_02  | Consultar información sobre una película | Mariana Ruiz | Integrante D |
 | HU_03  | Información de un actor           | Frank Garcia         | ...          |
 | HU_04  | ...           | ...         | ...          |
-| HU_05  | ...           | ...         | ...          |
+| HU_05  | Buscar película por título          | Cristian Acuña         | ...          |
 | HU_06  | Barra de búsqueda actores y directores            | Frank Garcia         | ...          |
 | HU_07  | Conocer películas con participación de actor| Federico Melo | ...          |
-| HU_08  | ...           | ...         | ...          |
+| HU_08  | Conocer películas dirigidas por director           | Cristian Acuña         | ...          |
 | HU_09  | Ver reseñas           | Juan Diego Ortega         | ...          |
 | HU_10  | ...           | ...         | ...          |
 | HU_11  | Filtrar películas por datos de las películas| Federico Melo | ...          |
