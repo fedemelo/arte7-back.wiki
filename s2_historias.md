@@ -81,12 +81,12 @@
 | Mockup                    | ![image](https://user-images.githubusercontent.com/78111224/185771963-f3c00122-47bb-4467-95a3-ad9e5664c6e6.png)          |
 | Mockup (pagina director)                  |![image](https://user-images.githubusercontent.com/78111224/185771976-6a121206-85b6-490f-bacc-f5e913b84079.png)|
 | Revisión criterios INVEST ||
-|| `Independiente` Si bien esta historia de usuario depende de la página en la que se muestra la información del autor, una vez se hace clic en la fotografía y se entra a la vista de películas con participación del actor, esta historia usuarios independiente de cualquier otra. Por ende, su acoplamiento no es muy grande y no es problemático. |
-| `Negociable`| La historia de usuario es negociable en dos sentidos: Primero, se puede cambiar la forma de acceso a la vista de películas de un actor, por ejemplo en lugar de hacer clic a la imagen presionar un botón; segundo, se puede modificar la forma en la que se muestran las películas, por ejemplo como una lista de nombres, como una lista de sólo los pósters de la película, o como una lista con ambas.|
-| `Valiosa`| Esta historia de usuario tiene gran importancia en tanto que da a esta página la ventaja de que un cinéfilo puede verdaderamente explorar la trayectoria de un actor y su trabajo.|
-| `Estimable`| La historia de usuario es estimable en tanto que se sabe que se deben agrupar todas las películas en las que ha participado cada actor y desplegarlas. Se estima su desarrollo para 4 días.|
-| `Pequeña`| La historia de usuario tiene un propósito claro y se enfoca únicamente en un actor a la vez.|
-| `Testeable`| La historia de usuario se puede probar con facilidad haciendo clic en la imagen de un actor y comprobando que todas las películas que allí aparecen cuenten con su directa participación. Además de eso, se puede revisar la base datos de películas para comprobar que ninguna película que tenga participación de dicho autor se omitió del listado. |
+|| `Independiente` Es independiente debido a que en ninguna otra HU es posible ver información detallada de los directores. |
+| | `Negociable` Es negociable puesto que el lugar de ubicación de cada uno de los datos y la foto se puede poner en el lugar que mejor convenga.|
+| | `Valiosa` Esta HU tiene gran importancia en tanto que da a esta página la ventaja de que un cinéfilo puede verdaderamente averiguar más acerca de un director en especifico.|
+| |  `Estimable` La HU es estimable porque su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana. |
+| |  `Pequeña` La HU tiene un propósito claro y se enfoca únicamente en un director a la vez.|
+| |  `Testeable` La HU se puede probar con facilidad haciendo clic en el nombre del director y comprobando que los datos necesarios aparezcan en pantalla. |
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
