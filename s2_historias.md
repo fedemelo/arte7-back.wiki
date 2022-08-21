@@ -93,8 +93,8 @@
 | Código                    | HU_05                                         |
 | Nombre                    | Buscar película por título                                 |
 | Descripción               | Como usuario quiero que la aplicación tenga una barra de búsqueda en la que pueda buscar películas para poder conocer la información de una película de la que tenga curiosidad.  |
-| Criterios de aceptación   | Se muestran todas las películas que contengan la palabra buscada en su nombre                                    |
-|                           | -	Después de la búsqueda el usuario puede hacer click sobre la película de la cual desee conocer más información sobre la película                                  |
+| Criterios de aceptación   | Se muestran todas las películas que contengan la palabra buscada en su nombre |                                 
+|                           | -	Después de la búsqueda el usuario puede hacer click sobre la película de la cual desee conocer más información sobre la película|                                  |
 |                           | -	Las películas se mostrarán con su póster |
 | Mockup                    | ![image](https://user-images.githubusercontent.com/98497136/185773442-1066dafb-9acb-4904-9ff5-c753146a0876.png)            |
 | Revisión criterios INVEST |                                               |
