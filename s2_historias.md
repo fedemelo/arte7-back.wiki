@@ -147,8 +147,9 @@
 | Criterios de aceptación   | Se muestran todas las películas que el director ha dirigido después de hacer clic sobre un director específico|                                   |
 |                           | -	Después de la búsqueda el usuario puede hacer click sobre la película de la cual desee conocer mas información sobre la película|                                    |
 |                           |-	Las películas se mostrarán con su póster |
-| Mockup                    |  
-![Screenshot 2022-08-20 222448](https://user-images.githubusercontent.com/98497136/185774031-d34dfbb9-e732-457b-907f-2a9ed0c6ebaa.png|
+| Mockup                    | 
+![Screenshot 2022-08-20 222448](https://user-images.githubusercontent.com/98497136/185774202-93561f2a-e273-4a0b-a30e-c53114fb8bbe.png)
+|
 | Revisión criterios INVEST |                                               |
 |Independiente:| Esta historia de usuario no interfiere con ninguna otra historia de usuario |
 |Negociable:| Será negociable que tanta información de la película se mostrará al mostrar los resultados de la búsqueda. También podrá ser negociable el nivel de filtros aplicables a esta selección.|
