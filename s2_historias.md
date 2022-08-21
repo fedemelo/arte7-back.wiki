@@ -63,19 +63,19 @@
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_03                                         |
-| Nombre                    | Información de un actor                                  |
-| Descripción               | Yo como usuario me gustaría poder observar información del casting (Nombre, edad, películas más destacadas en las que ha participado, de acuerdo a la calificación y fotografía) de una película para poder estar al tanto de la carrera de un actor. |
-| Criterios de aceptación   | Cada una de las películas mostradas en el catálogo ofrecen alguna opción para visualizar el casting.                                 |
-|                           | La información debe ser presentada de manera clara al usuario, con un buen contraste entre texto y fondo, se entiende al campo que pertenece la descripción.                                  |
+| Nombre                    | Consultar información de un actor                                 |
+| Descripción               | Yo como usuario me gustaría que al dar click sobre un actor pueda conocer Nombre, edad, bibliofria y fotografía para conocer más sobre un actor. |
+| Criterios de aceptación   |  La información debe ser presentada de manera clara al usuario, con un buen contraste entre texto y fondo, se entiende al campo que pertenece la descripción.                                  |
+|                           |  El espacio de información de bibliografia no podra superar un maximo de 250 palabras.                                 |
 | Mockup                    | ![Desktop - 1 (3)](https://user-images.githubusercontent.com/69653221/185754911-2036eaa7-822e-4f16-9285-ba382ef44220.png)|
-| Mockup (pagina actor)                  |![Desktop - 1 (4)](https://user-images.githubusercontent.com/69653221/185756433-a1c14b02-ef5b-4181-b0b9-c75bdc8800ea.png)|
+| Mockup (pagina actor)     | ![Desktop - 1](https://user-images.githubusercontent.com/69653221/185813867-a95cf6ca-d338-4c27-bde5-9d5cb17311f5.png)|
 | Revisión criterios INVEST |                                               |
-| Independiente                           | El Mockup se puede entender fácilmente y es un requerimiento que agrega nuevas funciones a la aplicación. |
+| Independiente                           | El HU es independiente pues solo esta enfocado en una funcionalidad en especifico de la aplicación y además este requerimiento aporta bastante valor a las funcionalidades.  |
 | Negociable                            |Puede ser negociada a lo largo de la implementación de la aplicación, pues se pueden agregar nuevas formas de desplegar información o se puede simplificar la visualización planteada y la información especificada.                                         |
 | Valiosa                            | Esta HU es valiosa pues lo que pretende implementar es una función básica en un catálogo de películas.                                   |
 | Estimable                           |HU es estimable pues las funciones de despliegue y la implementación grafica pueden ser tenidas en cuenta en el tiempo requerido para implementarlas en código.                                          |
 | Pequeña                           | La HU busca implementar una funcanalidad en especifico sobre uno de los servicios de la app                                |
-| Testeable                            | La HU es testeable pues es posible probar las funciones de despliegue de información usando alguna de las versiones de prueba de la aplicación. |
+| Testeable                            | La HU es testeable pues se puede probar con facilidad haciendo click en el nombre del actor y comprobando que los datos requeridos aparezcan en pantalla. |
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
@@ -116,15 +116,18 @@
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_06                                         |
 | Nombre                    | Barra de búsqueda actores y directores                                  |
-| Descripción               | Yo como usuario quiero poder disponer de alguna herramienta, barra de búsqueda, que me permita consultar actores y directores por su nombre para acceder fácilmente a su información. |
+| Descripción               | Yo como usuario quiero poder disponer de una  barra de búsqueda que me permita consultar actores y directores por su nombre para acceder fácilmente a su información. |
 | Criterios de aceptación   | Disponer de la barra de búsqueda en la interfaz de usuario.                                    |
-|                           | La interfaz de usuario debe poder arrojar resultados que concuerden con los parámetros de búsqueda, nombre.                                 
+|                           | La interfaz de usuario debe poder arrojar resultados que concuerden con los parámetros de búsqueda, nombre.  |
+|                           | Los resultados de busqueda deberan ser presentados en orden alfabetico. |
+|                           | Al dar click sobre una de las imagenes de los actores debe redirigirme a la paginade actor. |
+|                           |  En caso de que no se encuentren coincidencias con el nombre de actor introducido la pagina debera dar un mensaje claro de errror al usuario.                                 |                            
 | Mockup                    |![Desktop - 1 (2)](https://user-images.githubusercontent.com/69653221/185753586-df42227a-3025-4c26-b51a-5768b8fd0fac.png)|
 | Revisión criterios INVEST |                                               |
 | Independiente                           | El Mockup se puede entender fácilmente y la idea de barra de búsqueda es bastante intuitiva. |
 | Negociable                            |Puede ser negociada a lo largo de la implementación de la aplicación, pues se pueden agregar nuevas cosas o se puede simplificar la visualización planteada.                                          |
 | Valiosa                            | Esta HU es valiosa pues lo que pretende implementar es una función básica en un catálogo de películas.                                   |
-| Estimable                           |HU es estimable pues las funciones de búsquedas pueden ser tenidas en cuenta en el tiempo requerido para implementarlas en codigo.                                          |
+| Estimable                           |HU es estimable pues las funciones de búsquedas pueden ser tenidas en cuenta en el tiempo requerido para implementarlas en codigo, se espera que no se tarde más de una semana en implementarse el filtro y otra semana en implementar lan interfaz gráfica.                                          |
 | Pequeña                           | La HU tiene unos objetivos específicos y no pretende agregar condiciones a otros requisitos.                                |
 | Testeable                            | La HU es testeable pues es posible hacer pruebas de busquedas con actores que se encuentren en el catalogo y de acuerdo a esas pruebas determinar si la implementacion es correcta. |
 
