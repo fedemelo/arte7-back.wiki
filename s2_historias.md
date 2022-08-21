@@ -155,14 +155,12 @@
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_10                                         |
-| Nombre                    | Nombre HU_01                                  |
-| Descripción               | Como _rol_ quiero _objetivo_ para _beneficio_ |
-| Criterios de aceptación   | Criterio 1                                    |
-|                           | Criterio 2                                    |
-|                           | ...                                           |
-|                           | Criterio n                                    |
-| Mockup                    | _incluya acá la imagen del mockup_            |
-| Revisión criterios INVEST |                                               |
+| Nombre                    | Calificación de la película                                  |
+| Descripción               | Como cinéfilo quiero poder ver la calificación de una película en un rango desde 1 estrella hasta 5 estrellas, para poder conocer la opinión sobre la película.  |
+| Criterios de aceptación   | La visibilidad de la calificación debe estar a simple vista justo debajo de la caratula de la misma.                                    |
+
+| Mockup                    | ![Desktop - 1 (3)](https://user-images.githubusercontent.com/69653221/185754911-2036eaa7-822e-4f16-9285-ba382ef44220.png)|
+|| Revisión criterios INVEST |                                               |
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
