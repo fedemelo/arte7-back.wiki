@@ -148,9 +148,8 @@
 |                           | -	Después de la búsqueda el usuario puede hacer click sobre la película de la cual desee conocer mas información sobre la película|                                    |
 |                           |-	Las películas se mostrarán con su póster |
 | Mockup                    |
-
 |
-| Revisión criterios INVEST ||
+| Revisión criterios INVEST |                                                  |
 |Independiente:| Esta historia de usuario no interfiere con ninguna otra historia de usuario |
 |Negociable:| Será negociable que tanta información de la película se mostrará al mostrar los resultados de la búsqueda. También podrá ser negociable el nivel de filtros aplicables a esta selección.|
 |Valioso:| Debido a que la página está dirigida a personas amantes del cine y consideramos que es valioso para un amante del cine buscar una las películas de un director determinado|
