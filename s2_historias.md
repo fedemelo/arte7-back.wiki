@@ -162,13 +162,15 @@
 | Código                    | HU_09                                         |
 | Nombre                    | Ver reseñas                                   |
 | Descripción               | Como cinéfilo quiero poder ver los comentarios de otros cinéfilos sobre una película, en forma de reseñas de máximo 1000 caracteres, para poder hacerme una idea de cómo es la película |
-| Criterios de aceptación   | Criterio 1                                    |
-|                           | Criterio 2                                    |
-|                           | ...                                           |
-|                           | Criterio n                                    |
+| Criterios de aceptación   | - Mostrar la portada de la pelicula que se esta reseñando                                  |
+|                           | - La reseñas deben tener un límite de 1000 caracteres                                   |
 | Mockup                    |![Desktop - 1 (1)](https://user-images.githubusercontent.com/69549283/185771010-34c0d9a7-4238-4f4a-bcb3-6e4bebcd1c87.png)|
-| Revisión criterios INVEST | * Independiente:                                              |
-|                           | * Negociable: |
+| Revisión criterios INVEST |                                               |
+| Independiente |Esta HU no requiere información de alguna otra HU, ya que se concentra netamente en las opiniones sobre una película especifica.                                      | Negociable | En el MockUp se proporciona una posible vista de como resulta la pestaña de “reseñas”. Ahora bien, se puede negociar con el cliente dicha vista. |
+|Valioso | Al estar indeciso ante una película no conocida, es fundamental informarse y leer un par de criticas antes para saber si realmente vale la pena, a criterio personal, ver la película. Siempre es útil leer opiniones de personas, ya sean expertas o amateur, que saben de lo que hablan|
+|Estimable| Se considera que esta HU, dependiendo con las negociaciones con el cliente, es de mediano desarrollo. Se estima que en una semana estaría listo|
+|Pequeña| La HU esta bien definida y se puede delimitar su tiempo de elaboración.|
+|Testeable|La forma de probar esta HU es desplegando la pestaña de reseñas y comprobar que la película tenga reseñas escritas (en caso de que no tenga, simplemente saldrá en blanco)
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
@@ -210,11 +212,16 @@
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_12                                         |
-| Nombre                    | Nombre HU_01                                  |
-| Descripción               | Como _rol_ quiero _objetivo_ para _beneficio_ |
-| Criterios de aceptación   | Criterio 1                                    |
-|                           | Criterio 2                                    |
-|                           | ...                                           |
-|                           | Criterio n                                    |
-| Mockup                    | _incluya acá la imagen del mockup_            |
+| Nombre                    | Filtrar películas por calidad y popularidad                                  |
+| Descripción               | Como cinéfilo quiero poder filtrar las películas con base en las mejor calificadas por los demás cinéfilos, por las más premiadas en número total de premios y por popularidad para poder determinar qué película ver con base en la opinión general |
+| Criterios de aceptación   | Se filtran las películas de mejor calidad entre en rango de 0 a 5 estrellas                                   |
+|                           | Se filaran las películas más populares ordenandolas de mayor a menor cantidad de reseñas                             |
+|                           | Se filtran las películas más premiadas dependiendo la cantidad de nominaciones de dicha película (se usarán los premios más destacados de la industria, a saber los Oscar y Globos de Oro )                                  |
+| Mockup                    | ![Frame 1 (2)](https://user-images.githubusercontent.com/69549283/185778377-f488f42a-985d-4e8d-a9f4-0c00e7f7e207.png)|
 | Revisión criterios INVEST |                                               |
+|Independiene|Esta HU no requiere información de alguna otra HU. Aunque la acción de filtrar ya este dentro del programa, los parámetros son diferentes|
+|Negociable|En el MockUp se proporciona una posible vista de como son los filtros y de cómo faltar. Se puede negociar con el cliente como quiere que funcionen finalmente los filtros|
+|Valioso|Un cinéfilo puede rápidamente decantarse por las opciones que, según la opinión, son las mejores. Usando estos filtros el usuario tiene una experiencia más efectiva y ordenada de lo que quiere consultar, para luego ver|
+|Estimable|Se considera que esta HU, dependiendo con las negociaciones con el cliente, es de desarrollo complejo, puesto que se tienen que ejecutar 3 filtros (o menos, dependiendo de las negociaciones). Se estima un tiempo de 12 días.|
+|Pequeña|La HU esta bien definida y se puede estimar su tiempo de elaboración. |
+|Testeable|La forma de probar esta HU es haciendo clic sobre algún cuadro frente a los filtros, para que así muestre las películas con las condiciones dadas por el usuario|
