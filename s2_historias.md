@@ -67,8 +67,7 @@
 | Descripción               | Yo como usuario me gustaría que al dar click sobre un actor pueda conocer Nombre, edad, bibliofria y fotografía para conocer más sobre un actor. |
 | Criterios de aceptación   |  La información debe ser presentada de manera clara al usuario, con un buen contraste entre texto y fondo, se entiende al campo que pertenece la descripción.                                  |
 |                           |  El espacio de información de bibliografia no podra superar un maximo de 250 palabras.                                 |
-| Mockup                    | ![Desktop - 1 (3)](https://user-images.githubusercontent.com/69653221/185754911-2036eaa7-822e-4f16-9285-ba382ef44220.png)|
-| Mockup (pagina actor)     | ![Desktop - 1](https://user-images.githubusercontent.com/69653221/185813867-a95cf6ca-d338-4c27-bde5-9d5cb17311f5.png)|
+| Mockup                    | ![Desktop - 1](https://user-images.githubusercontent.com/69653221/185813867-a95cf6ca-d338-4c27-bde5-9d5cb17311f5.png)|
 | Revisión criterios INVEST |                                               |
 | Independiente                           | El HU es independiente pues solo esta enfocado en una funcionalidad en especifico de la aplicación y además este requerimiento aporta bastante valor a las funcionalidades.  |
 | Negociable                            |Puede ser negociada a lo largo de la implementación de la aplicación, pues se pueden agregar nuevas formas de desplegar información o se puede simplificar la visualización planteada y la información especificada.                                         |
