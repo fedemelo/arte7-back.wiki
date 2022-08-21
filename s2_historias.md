@@ -159,8 +159,8 @@
 | Descripción               | Como cinéfilo quiero poder ver la calificación de una película en un rango desde 1 estrella hasta 5 estrellas, para poder conocer la opinión sobre la película.  |
 | Criterios de aceptación   | La visibilidad de la calificación debe estar a simple vista justo debajo de la caratula de la misma.                                    |
 | Mockup                    | ![image](https://user-images.githubusercontent.com/78111224/185772152-47f2c38e-e2d2-4a2d-a87e-1e936df34dc5.png)          |
-
-| Revisión criterios INVEST |                                               |                                           |
+| Revisión criterios INVEST | * Independiente:                                              |
+|                           | * Negociable: |
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
