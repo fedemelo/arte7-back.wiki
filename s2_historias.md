@@ -96,7 +96,7 @@
 | Criterios de aceptación   | Se muestran todas las películas que contengan la palabra buscada en su nombre |                                 
 |                           | -	Después de la búsqueda el usuario puede hacer click sobre la película de la cual desee conocer más información sobre la película|                                  |
 |                           | -	Las películas se mostrarán con su póster |
-| Mockup                    | ![image](https://user-images.githubusercontent.com/98497136/185773442-1066dafb-9acb-4904-9ff5-c753146a0876.png)            |
+| Mockup                    | ![image](https://user-images.githubusercontent.com/98497136/185773442-1066dafb-9acb-4904-9ff5-c753146a0876.png) |
 | Revisión criterios INVEST |                                               |
 |Independiente:| Esta historia de usuario no interfiere con ninguna otra historia de usuario |
 |Negociable: |Será negociable que tanta información de la película se mostrará al mostrar los resultados de la búsqueda. También podrá ser negociable el nivel de filtros aplicables a esta selección.|
