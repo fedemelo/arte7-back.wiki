@@ -178,7 +178,7 @@
 |                           | - La reseñas deben tener un límite de 1000 caracteres                                   |
 | Mockup                    |![Desktop - 1 (1)](https://user-images.githubusercontent.com/69549283/185771010-34c0d9a7-4238-4f4a-bcb3-6e4bebcd1c87.png)|
 | Revisión criterios INVEST |                                               |
-| Independiente |Esta HU no requiere información de alguna otra HU, ya que se concentra netamente en las opiniones sobre una película especifica.  |                              | Negociable | En el MockUp se proporciona una posible vista de como resulta la pestaña de “reseñas”. Ahora bien, se puede negociar con el cliente dicha vista. |
+| Independiente | Esta HU no requiere información de alguna otra HU, ya que se concentra netamente en las opiniones sobre una película especifica.  |                              |Negociable | En el MockUp se proporciona una posible vista de como resulta la pestaña de “reseñas”. Ahora bien, se puede negociar con el cliente dicha vista|
 |Valioso | Al estar indeciso ante una película no conocida, es fundamental informarse y leer un par de criticas antes para saber si realmente vale la pena, a criterio personal, ver la película. Siempre es útil leer opiniones de personas, ya sean expertas o amateur, que saben de lo que hablan|
 |Estimable| Se considera que esta HU, dependiendo con las negociaciones con el cliente, es de mediano desarrollo. Se estima que en una semana estaría listo|
 |Pequeña| La HU esta bien definida y se puede delimitar su tiempo de elaboración.|
