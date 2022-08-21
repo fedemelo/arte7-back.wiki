@@ -184,7 +184,7 @@
 | `Valioso`| Al estar indeciso ante una película no conocida, es fundamental informarse y leer un par de criticas antes para saber si realmente vale la pena, a criterio personal, ver la película. Siempre es útil leer opiniones de personas, ya sean expertas o amateur, que saben de lo que hablan|
 | `Estimable`| Se considera que esta HU, dependiendo con las negociaciones con el cliente, es de mediano desarrollo. Se estima que en una semana estaría listo|
 | `Pequeña`| La HU esta bien definida y se puede delimitar su tiempo de elaboración.|
-| `Testeable`|La forma de probar esta HU es desplegando la pestaña de reseñas y comprobar que la película tenga reseñas escritas (en caso de que no tenga, simplemente saldrá en blanco)
+| `Testeable`|La forma de probar esta HU es desplegando la pestaña de reseñas y comprobar que la película tenga reseñas escritas (en caso de que no tenga, simplemente saldrá en blanco)|
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
