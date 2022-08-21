@@ -144,15 +144,14 @@
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_09                                         |
 | Nombre                    | Ver reseñas                                   |
-| Descripción               | Como cinéfilo quiero poder ver los comentarios de otros cinéfilos sobre una película, en forma de reseñas de máximo 1000 palabras, para poder hacerme una idea de cómo es la película |
+| Descripción               | Como cinéfilo quiero poder ver los comentarios de otros cinéfilos sobre una película, en forma de reseñas de máximo 1000 caracteres, para poder hacerme una idea de cómo es la película |
 | Criterios de aceptación   | Criterio 1                                    |
 |                           | Criterio 2                                    |
 |                           | ...                                           |
 |                           | Criterio n                                    |
-| Mockup                    |![Desktop - 1 (1)](https://user-images.githubusercontent.com/69549283/185771010-34c0d9a7-4238-4f4a-bcb3-6e4bebcd1c87.png)
- |
-| Revisión criterios INVEST |                                               |
-
+| Mockup                    |![Desktop - 1 (1)](https://user-images.githubusercontent.com/69549283/185771010-34c0d9a7-4238-4f4a-bcb3-6e4bebcd1c87.png)|
+| Revisión criterios INVEST | * Independiente:                                              |
+|                           | * Negociable: |
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
