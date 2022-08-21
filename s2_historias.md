@@ -70,6 +70,12 @@
 | Mockup                    | ![Desktop - 1 (3)](https://user-images.githubusercontent.com/69653221/185754911-2036eaa7-822e-4f16-9285-ba382ef44220.png)|
 | Mockup (pagina actor)                  |![Desktop - 1 (4)](https://user-images.githubusercontent.com/69653221/185756433-a1c14b02-ef5b-4181-b0b9-c75bdc8800ea.png)|
 | Revisión criterios INVEST |                                               |
+| Independiente                           | El Mockup se puede entender fácilmente y es un requerimiento que agrega nuevas funciones a la aplicación. |
+| Negociable                            |Puede ser negociada a lo largo de la implementación de la aplicación, pues se pueden agregar nuevas formas de desplegar información o se puede simplificar la visualización planteada y la información especificada.                                         |
+| Valiosa                            | Esta HU es valiosa pues lo que pretende implementar es una función básica en un catálogo de películas.                                   |
+| Estimable                           |HU es estimable pues las funciones de despliegue y la implementación grafica pueden ser tenidas en cuenta en el tiempo requerido para implementarlas en código.                                          |
+| Pequeña                           | La HU busca implementar una funcanalidad en especifico sobre uno de los servicios de la app                                |
+| Testeable                            | La HU es testeable pues es posible probar las funciones de despliegue de información usando alguna de las versiones de prueba de la aplicación. |
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
@@ -115,6 +121,12 @@
 |                           | La interfaz de usuario debe poder arrojar resultados que concuerden con los parámetros de búsqueda, nombre.                                 
 | Mockup                    |![Desktop - 1 (2)](https://user-images.githubusercontent.com/69653221/185753586-df42227a-3025-4c26-b51a-5768b8fd0fac.png)|
 | Revisión criterios INVEST |                                               |
+| Independiente                           | El Mockup se puede entender fácilmente y la idea de barra de búsqueda es bastante intuitiva. |
+| Negociable                            |Puede ser negociada a lo largo de la implementación de la aplicación, pues se pueden agregar nuevas cosas o se puede simplificar la visualización planteada.                                          |
+| Valiosa                            | Esta HU es valiosa pues lo que pretende implementar es una función básica en un catálogo de películas.                                   |
+| Estimable                           |HU es estimable pues las funciones de búsquedas pueden ser tenidas en cuenta en el tiempo requerido para implementarlas en codigo.                                          |
+| Pequeña                           | La HU tiene unos objetivos específicos y no pretende agregar condiciones a otros requisitos.                                |
+| Testeable                            | La HU es testeable pues es posible hacer pruebas de busquedas con actores que se encuentren en el catalogo y de acuerdo a esas pruebas determinar si la implementacion es correcta. |
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
