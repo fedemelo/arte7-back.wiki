@@ -13,7 +13,7 @@
 | HU_07  | Conocer películas con participación de actor| Federico Melo | ...          |
 | HU_08  | Conocer películas dirigidas por director           | Cristian Acuña         | ...          |
 | HU_09  | Ver reseñas           | Juan Diego Ortega         | ...          |
-| HU_10  | Calificación por película            | ...         | ...          |
+| HU_10  | Calificación por película            | Juan Cuellar         | ...          |
 | HU_11  | Filtrar películas por datos de las películas| Federico Melo | ...          |
 | HU_12  | Filtrar películas por calidad y popularidad           | Juan Diego Ortega         | ...          |
 
