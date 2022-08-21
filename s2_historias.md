@@ -81,8 +81,8 @@
 | Mockup                    | ![image](https://user-images.githubusercontent.com/78111224/185771963-f3c00122-47bb-4467-95a3-ad9e5664c6e6.png)          |
 | Mockup (pagina director)                  |![image](https://user-images.githubusercontent.com/78111224/185771976-6a121206-85b6-490f-bacc-f5e913b84079.png)|
 | Revisión criterios INVEST ||
-|| `Independiente` Es independiente debido a que en ninguna otra HU es posible ver información detallada de los directores. |
-| | `Negociable` Es negociable puesto que el lugar de ubicación de cada uno de los datos y la foto se puede poner en el lugar que mejor convenga.|
+||  Es `Independiente` debido a que en ninguna otra HU es posible ver información detallada de los directores. |
+| |  Es `Negociable` puesto que el lugar de ubicación de cada uno de los datos y la foto se puede poner en el lugar que mejor convenga.|
 | | `Valiosa` Esta HU tiene gran importancia en tanto que da a esta página la ventaja de que un cinéfilo puede verdaderamente averiguar más acerca de un director en especifico.|
 | |  `Estimable` La HU es estimable porque su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana. |
 | |  `Pequeña` La HU tiene un propósito claro y se enfoca únicamente en un director a la vez.|
@@ -177,8 +177,13 @@
 | Descripción               | Como cinéfilo quiero poder ver la calificación de una película en un rango desde 1 estrella hasta 5 estrellas, para poder conocer la opinión sobre la película.  |
 | Criterios de aceptación   | La visibilidad de la calificación debe estar a simple vista justo debajo de la caratula de la misma.                                    |
 | Mockup                    | ![image](https://user-images.githubusercontent.com/78111224/185772152-47f2c38e-e2d2-4a2d-a87e-1e936df34dc5.png)          |
-| Revisión criterios INVEST | * Independiente:                                              |
-|                           | * Negociable: |
+| Revisión criterios INVEST ||
+||  Es `Independiente` debido a que en ninguna otra HU hace referencia a la cantidad de estrellas de la película. |
+| |  Es `Negociable` puesto que  la manera en que se presenta la calificación es completamente modificable.|
+| | `Valiosa` Esta HU tiene gran importancia debido a que permite al cinéfilo verificar la calidad de la película según el publico antes de verla.|
+| |   La HU es `Estimable` porque su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana. |
+| |  `Pequeña` La HU tiene un propósito claro y se enfoca únicamente en mostrar la calificación de cada una de las películas.|
+| |  `Testeable` La HU se puede probar con facilidad  debido a que tiene que estar presente en la pagina de todas las películas. |
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
