@@ -74,9 +74,9 @@
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_04                                         |
-| Nombre                    | Nombre HU_01                                  |
-| Descripción               | Como _rol_ quiero _objetivo_ para _beneficio_ |
-| Criterios de aceptación   | Criterio 1                                    |
+| Nombre                    | Información de un director                    |
+| Descripción               | Como cinéfilo quiero que al dar click en un director pueda conocer su nombre, su nacionalidad, su fecha de nacimiento,  ver su fotografía y una breve biografía en 280 caracteres o menos. |
+| Criterios de aceptación   | Todas las películas mostradas en el catalogo deben tener la opción de clickear el respectivo director,                                   |
 |                           | Criterio 2                                    |
 |                           | ...                                           |
 |                           | Criterio n                                    |
