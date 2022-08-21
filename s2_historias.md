@@ -4,8 +4,8 @@
 
 | Código | Nombre       | Asignada a   | Revisada por |
 | ------ | ------------ | ------------ | ------------ |
-| HU_01  | Ver listado de películas | Mariana Ruiz | Integrante B |
-| HU_02  | Consultar información sobre una película | Mariana Ruiz | Integrante D |
+| HU_01  | Ver listado de películas | Mariana Ruiz | ...      |
+| HU_02  | Consultar información sobre una película | Mariana Ruiz | ...       |
 | HU_03  | Información de un actor           | Frank Garcia         | ...          |
 | HU_04  | Información de un director           | Juan Cuellar        | ...          |
 | HU_05  | Buscar película por título          | Cristian Acuña         | ...          |
