@@ -142,14 +142,20 @@
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_08                                         |
-| Nombre                    | Nombre HU_01                                  |
-| Descripción               | Como _rol_ quiero _objetivo_ para _beneficio_ |
-| Criterios de aceptación   | Criterio 1                                    |
-|                           | Criterio 2                                    |
-|                           | ...                                           |
-|                           | Criterio n                                    |
+| Nombre                    | Conocer películas dirigidas por director                              |
+| Descripción               | Como usuario quiero que al dar clic sobre la fotografía de un director se despliegue el listado de películas que ha dirigido, para encontrar películas dirigidas por el director|
+| Criterios de aceptación   | Se muestran todas las películas que el director ha dirigido después de hacer clic sobre un director específico                                   |
+|                           | -	Después de la búsqueda el usuario puede hacer click sobre la película de la cual desee conocer mas información sobre la película                                    |
+|                           |-	Las películas se mostrarán con su póster |
 | Mockup                    | _incluya acá la imagen del mockup_            |
 | Revisión criterios INVEST |                                               |
+|Independiente:| Esta historia de usuario no interfiere con ninguna otra historia de usuario |
+|Negociable:| Será negociable que tanta información de la película se mostrará al mostrar los resultados de la búsqueda. También podrá ser negociable el nivel de filtros aplicables a esta selección.|
+|Valioso:| Debido a que la página está dirigida a personas amantes del cine y consideramos que es valioso para un amante del cine buscar una las películas de un director determinado|
+|Estimable:| Se estima que se puede lograr esta historia de usuario en una semana|
+|Pequeña:| Esta historia de usuario no requiere un gran número de líneas de código ni se vería afectada por demoras en otros aspectos de desarrollo por lo que consideramos que la tarea es pequeña.|
+|Testeable:| Se puede testear haciendo click sobre los directores y se deberán desplegar las películas dirigidas por el director|
+
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
