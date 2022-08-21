@@ -77,8 +77,7 @@
 | Nombre                    | Información de un director                    |
 | Descripción               | Como cinéfilo quiero que al dar click en un director pueda conocer su nombre, su nacionalidad, su fecha de nacimiento,  ver su fotografía y una breve biografía en 280 caracteres o menos. |
 | Criterios de aceptación   | Todas las películas mostradas en el catalogo deben tener la opción de clickear el respectivo director,                                   |
-|                           | La información debe ser presentada de manera clara al usuario, con un buen contraste entre texto y fondo.                                |
-
+|                           | La información debe ser presentada de manera clara al usuario, con un buen contraste entre texto y fondo.                                  |
 | Mockup                    | _incluya acá la imagen del mockup_            |
 | Revisión criterios INVEST |                                               |
 
