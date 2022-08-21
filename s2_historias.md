@@ -105,7 +105,7 @@
 | Mockup                    | ![image](https://user-images.githubusercontent.com/98497136/185773442-1066dafb-9acb-4904-9ff5-c753146a0876.png) |
 | Revisión criterios INVEST |                                               |
 |Independiente:| Esta historia de usuario no interfiere con ninguna otra historia de usuario |
-|Negociable: |Será negociable que tanta información de la película se mostrará al mostrar los resultados de la búsqueda. También podrá ser negociable el nivel de filtros aplicables a esta selección.|
+|Negociable: |Será negociable que tanta información de la película se mostrará al mostrar los resultados de la búsqueda, por ejemplo si solo se mostrará el nombre de la película, o si también se mostrarán la duración, el director, el género o demás detalles de la película que pudieran ser relevantes. También podrá ser negociable el nivel de filtros aplicables a esta selección, es decir que si se podrán filtrar películas por género, duración, etc. en el listado de películas encontradas.|
 |Valioso: |Debido a que la página está dirigida a personas amantes del cine y consideramos que es valioso para un amante del cine buscar una película en específico para observar su información|
 |Estimable:| Se estima que se puede lograr esta historia de usuario en una semana|
 |Pequeña:| Esta historia de usuario no requiere un gran número de líneas de código ni se vería afectada por demoras en otros aspectos de desarrollo por lo que consideramos que la tarea es pequeña.|
@@ -162,7 +162,7 @@
 | Mockup    |![image](https://user-images.githubusercontent.com/78111224/185774589-90e5c0ab-5b85-49fc-b3a2-3c893c6df5ec.png)|
 | Revisión criterios INVEST |                                                  |
 |Independiente:| Esta historia de usuario no interfiere con ninguna otra historia de usuario |
-|Negociable:| Será negociable que tanta información de la película se mostrará al mostrar los resultados de la búsqueda. También podrá ser negociable el nivel de filtros aplicables a esta selección.|
+|Negociable:| Será negociable que tanta información de la película se mostrará al mostrar los resultados de la búsqueda, por ejemplo si solo se mostrará el nombre de la película, o si también se mostrarán la duración, el director, el género o demás detalles de la película que pudieran ser relevantes. También podrá ser negociable el nivel de filtros aplicables a esta selección, es decir que si se podrán filtrar películas por género, duración, etc. en el listado de películas encontradas.|
 |Valioso:| Debido a que la página está dirigida a personas amantes del cine y consideramos que es valioso para un amante del cine buscar una las películas de un director determinado|
 |Estimable:| Se estima que se puede lograr esta historia de usuario en una semana|
 |Pequeña:| Esta historia de usuario no requiere un gran número de líneas de código ni se vería afectada por demoras en otros aspectos de desarrollo por lo que consideramos que la tarea es pequeña.|
