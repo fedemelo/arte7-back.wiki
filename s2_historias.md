@@ -4,18 +4,18 @@
 
 | Código | Nombre       | Asignada a   | Revisada por |
 | ------ | ------------ | ------------ | ------------ |
-| HU_01  | Ver listado de películas | Mariana Ruiz | ...      |
-| HU_02  | Consultar información sobre una película | Mariana Ruiz | ...       |
-| HU_03  | Información de un actor           | Frank Garcia         | ...          |
-| HU_04  | Información de un director           | Juan Cuellar        | ...          |
-| HU_05  | Buscar película por título          | Cristian Acuña         | ...          |
-| HU_06  | Barra de búsqueda actores y directores            | Frank Garcia         | ...          |
-| HU_07  | Conocer películas con participación de actor| Federico Melo | ...          |
-| HU_08  | Conocer películas dirigidas por director           | Cristian Acuña         | ...          |
-| HU_09  | Ver reseñas           | Juan Diego Ortega         | ...          |
-| HU_10  | Calificación por película            | Juan Cuellar         | ...          |
-| HU_11  | Filtrar películas por datos de las películas| Federico Melo | ...          |
-| HU_12  | Filtrar películas por calidad y popularidad           | Juan Diego Ortega         | ...          |
+| HU_01  | Ver listado de películas | Mariana Ruiz |Federico Melo|
+| HU_02  | Consultar información sobre una película | Mariana Ruiz |Federico Melo|
+| HU_03  | Información de un actor| Frank Garcia| Mariana Ruiz |
+| HU_04  | Información de un director| Juan Cuellar| Juan Diego Ortega|
+| HU_05  | Buscar película por título| Cristian Acuña|  Juan Cuellar|
+| HU_06  | Barra de búsqueda actores y directores| Frank Garcia| Mariana Ruiz |
+| HU_07  | Conocer películas con participación de actor| Federico Melo | Frank García|
+| HU_08  | Conocer películas dirigidas por director| Cristian Acuña| Juan Cuellar|
+| HU_09  | Ver reseñas| Juan Diego Ortega| Cristian Acuña|
+| HU_10  | Calificación por película| Juan Cuellar| Juan Diego Ortega|
+| HU_11  | Filtrar películas por datos de las películas| Federico Melo |Frank García|
+| HU_12  | Filtrar películas por calidad y popularidad| Juan Diego Ortega| Cristian Acuña|
 
 > Por cada historia de usuario que haya definido en la lista anterior incluya este formato de detalle
 
