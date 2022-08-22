@@ -30,34 +30,34 @@
 |                           | La popularidad se medirá con un contador en las visitas de cada página del detalle de una película. Así, la película más popular es la que haya tenido más visitas en las últimas 24 horas. |
 | Mockup (Vista principal)                   | ![image](https://user-images.githubusercontent.com/85649102/185771521-183e86f0-5f47-4b4b-a716-01d6b8777836.png)          |
 | Revisión criterios INVEST |                                               |
-| Independiente| La HU se centra en el listado de películas. Es independiente de las demás y no necesita tener implementada otra HU.|
-| Negociable| Los detalles que se muestran de cada película y la forma en que se muestran son negociables. Por ejemplo, si se quiere incluir la calificación o si se quiere mostrar solo el título en el idioma original. Por otro lado, la definición de popularidad también podría estar sujeta a cambios acordes al desarrollo del proyecto.|
-| Valiosa                            | Esta HU es de las más importantes para la aplicación porque será la primera página que verá el usuario.|
-| Estimable                           | Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana.|
-| Pequeña                           | La HU tiene límites claros. Su alcance y duración pueden ser evaluados. Además no involucra muchos elementos, es únicamente listar las películas, sin abordar actores o directores.|
-| Testeable                            | La HU se puede probar con facilidad al dar un conjunto de datos de películas que incluyan su popularidad para comprobar su despliegue.|
+| `Independiente`| La HU se centra en el listado de películas. Es independiente de las demás y no necesita tener implementada otra HU.|
+| `Negociable`| Los detalles que se muestran de cada película y la forma en que se muestran son negociables. Por ejemplo, si se quiere incluir la calificación o si se quiere mostrar solo el título en el idioma original. Por otro lado, la definición de popularidad también podría estar sujeta a cambios acordes al desarrollo del proyecto.|
+| `Valiosa`| Esta HU es de las más importantes para la aplicación porque será la primera página que verá el usuario.|
+| `Estimable`| Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana.|
+| `Pequeña`| La HU tiene límites claros. Su alcance y duración pueden ser evaluados. Además no involucra muchos elementos, es únicamente listar las películas, sin abordar actores o directores.|
+| `Testeable`| La HU se puede probar con facilidad al dar un conjunto de datos de películas que incluyan su popularidad para comprobar su despliegue.|
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_02                                         |
 | Nombre                    | Consultar información sobre una película                                  |
 | Descripción               | Como usuario quiero que al dar clic a una película pueda conocer su nombre, su póster, sus géneros, su duración, sus directores, el país, un listado de sus actores principales, la fecha de estreno, sus nominaciones y premios, y enlace al trailer en YouTube. El país de la película se entiende como el país al que pertenece la compañía productora de la misma.   |
-| Criterios de aceptación   | El nombre de la película debe estar en español, en el idioma original o en ambos                                    |
+| Criterios de aceptación   | El nombre de la película debe estar en español, en el idioma original o en ambos.|
 |                           | Si la película tiene varios póster, se eligirá uno de ellos.                                    |
-|                           | Una pelicula puede tener más de un género y más de un director                                          |
-|                           | La duración debe estar en formato hh:mm                                    |
-|                           | El nombre del país debe estar escrito en inglés o español                                     |
-|                           | En el listado de actores principales pueden aparecer tantos como haya en la película. Además, no es necesario que aparezca una foto de los actores en esta lista                                     |
-|                           | Las nominaciones y premios pueden aparecer en la misma lista siempre y cuando se indique para caso si fue un premio o una nominación.                                     |
-|                           | Si la película no tiene un enlace al trailer en Youtube se debe informar al usuario de su inexistencia                                     |
+|                           | Una pelicula puede tener más de un género y más de un director.|
+|                           | La duración debe estar en formato hh:mm.|
+|                           | El nombre del país debe estar escrito en inglés o español.|
+|                           | En el listado de actores principales pueden aparecer tantos como haya en la película. Además, no es necesario que aparezca una foto de los actores en esta lista.|
+|                           | Las nominaciones y premios pueden aparecer en la misma lista siempre y cuando se indique para caso si fue un premio o una nominación.|
+|                           | Si la película no tiene un enlace al trailer en Youtube se debe informar al usuario de su inexistencia.|
 | Mockup (Detalle Película)                   | ![image](https://user-images.githubusercontent.com/85649102/185772299-cb8bd74f-409b-4f56-a926-fa5fc0f7e525.png)           |
-| Revisión criterios INVEST |                                               |
-| Independiente                          | La HU se centra en la información particular de cada película. Es independiente de las demás y no necesita tener implementada otra HU                                  |
-| Negociable                            | La forma en que se muestra la información de la película es negociable. Por ejemplo, si se quiere incluir imagenes de los actores o el año en el que se ganó cierto premio                                           |
-| Valiosa                            | Esta HU es de la más importante para la aplicación porque será la que le proporcionará información a los usuarios sobre las películas para que las vean.                                   |
-| Estimable                           | Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana                                   |
-| Pequeña                           | La HU tiene límites claros. Su alcance y duranción pueden ser evaluados                                   |
-| Testeable                            | La HU se puede probar con facilidad a partir de datos específicos de una película, para verificar su despliegue                                  |
+| Revisión criterios INVEST ||
+| `Independiente`| La HU se centra en la información particular de cada película. Únicamente necesita que el usuario pueda llegar a esta vista haciendo clic en una película desde otras vistas, por lo que su acoplamiento es bajo y no depende directamente de otras historias de usuario.|
+| `Negociable`| La forma en que se muestra la información de la película es negociable, al igual que lo es remover o añadir información mostrada. Por ejemplo, si se quiere incluir imágenes de los actores o el año en el que se ganó cierto premio. También son negociables qué premios serán incluidos. |
+| `Valiosa`| Esta HU es de las más importante para la aplicación porque será la que le proporcionará información a los usuarios sobre las películas para que puedan informarse y posiblemente elegir verlas.|
+| `Estimable`| Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana.|
+| `Pequeña`| La HU tiene límites claros. Se centra en la información de cada película y tiene un único propósito: exponer los datos que se tienen sobre cada película. Su alcance y duración pueden ser evaluados.|
+| `Testeable`| La HU se puede probar con facilidad a partir de datos específicos de una película, para verificar su despliegue.|
 
 
 | Item                      | Detalle                                       |
