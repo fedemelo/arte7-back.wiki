@@ -6,6 +6,7 @@
 
 - [Historias de usuario definidas, detalladas y revisadas](s2_historias)
 - [Lanzamiento ciclo 1](s2_lanzamientoCiclo1)
+- [Retroalimentación](s2_retroalimentacion)
 
 ### Semana 3
 
