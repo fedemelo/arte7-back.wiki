@@ -90,7 +90,7 @@
 | |  Es `Negociable` puesto que el lugar de ubicación de cada uno de los datos y la foto se puede poner en el lugar que mejor convenga.|
 | | `Valiosa` Esta HU tiene gran importancia en tanto que da a esta página la ventaja de que un cinéfilo puede verdaderamente averiguar más acerca de un director en especifico.|
 | |  `Estimable` La HU es estimable porque su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana. |
-| |  `Pequeña` La HU tiene un propósito claro y se enfoca únicamente en un director a la vez.|
+| |  `Pequeña` La HU se enfoca únicamente en un director a la vez.|
 | |  `Testeable` La HU se puede probar con facilidad haciendo clic en el nombre del director y comprobando que los datos necesarios aparezcan en pantalla. |
 
 | Item                      | Detalle                                       |
