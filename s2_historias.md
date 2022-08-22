@@ -25,17 +25,17 @@
 | Nombre                    | Ver listado de películas                                 |
 | Descripción               | Como cinéfilo quiero que al entrar a la vista principal de la aplicación pueda ver un listado de películas organizadas por popularidad con el propósito de conocer sugerencias de películas que están en tendencia. La popularidad se entiende como la cantidad de visitas que haya tenido la vista con el detalle sobre la película. |
 | Criterios de aceptación   | Al entrar a la página, el usuario debe ver un listado de al menos 5 películas organizadas por popularidad. Por cada película su póster y su nombre en español.|
-|                           | Si una película no tiene póster, se debe poner un rectángulo de las mismas dimensiones de los demás poster en su lugar |
+|                           | Si una película no tiene póster, se debe poner un rectángulo de las mismas dimensiones de los demás póster en su lugar. |
 |                           | En caso de no haber ninguna película, debe indicarse que hay 0 películas para mostrar. |
-|                           | La popularidad se medirá con un contador en las visitas de cada página del detalle de una película. Así, la película más popular es la que haya tenido más visitas en las últimas 24 horas |
+|                           | La popularidad se medirá con un contador en las visitas de cada página del detalle de una película. Así, la película más popular es la que haya tenido más visitas en las últimas 24 horas. |
 | Mockup (Vista principal)                   | ![image](https://user-images.githubusercontent.com/85649102/185771521-183e86f0-5f47-4b4b-a716-01d6b8777836.png)          |
 | Revisión criterios INVEST |                                               |
-| Independiente                           | La HU se centra en el listado de películas. Es independiente de las demás y no necesita tener implementada otra HU                                  |
-| Negociable                            | Los detalles que se muestran de cada película y la forma en que se muestran son negociables. Por ejemplo, si se quiere incluir la calificación o si se quiere mostrar solo el título en el idioma original. Por otro lado, la definición de popularidad también podría estar sujeta a cambios acordes al desarrollo del proyecto                                          |
-| Valiosa                            | Esta HU es de las más importantes para la aplicación porque será la primera página que verá el usuario.                                   |
-| Estimable                           | Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana                                   |
-| Pequeña                           | La HU tiene límites claros. Su alcance y duranción pueden ser evaluados                                   |
-| Testeable                            | La HU se puede probar con facilidad al dar un conjunto de datos de películas que incluyan su popularidad para comprobar su despliegue                                  |
+| Independiente| La HU se centra en el listado de películas. Es independiente de las demás y no necesita tener implementada otra HU.|
+| Negociable| Los detalles que se muestran de cada película y la forma en que se muestran son negociables. Por ejemplo, si se quiere incluir la calificación o si se quiere mostrar solo el título en el idioma original. Por otro lado, la definición de popularidad también podría estar sujeta a cambios acordes al desarrollo del proyecto.|
+| Valiosa                            | Esta HU es de las más importantes para la aplicación porque será la primera página que verá el usuario.|
+| Estimable                           | Su especificidad hace que sea perfecta para ser desarrollada en el marco de una semana.|
+| Pequeña                           | La HU tiene límites claros. Su alcance y duración pueden ser evaluados. Además no involucra muchos elementos, es únicamente listar las películas, sin abordar actores o directores.|
+| Testeable                            | La HU se puede probar con facilidad al dar un conjunto de datos de películas que incluyan su popularidad para comprobar su despliegue.|
 
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
