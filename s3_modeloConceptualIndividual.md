@@ -10,8 +10,8 @@
 
 
 ### Modelo conceptual integrante 2 [Federico Melo Barrero]
-![Arte7 - UML Individual Fede](https://user-images.githubusercontent.com/88688814/186536071-23f0955f-6f16-49db-b2b5-9bc34bad18f9.svg)
- 
+![Arte7 - UML Individual Fede](https://user-images.githubusercontent.com/88688814/186536152-528fc3ad-9a91-42bf-ba15-5614bbb60c44.png)
+
 
 ### Modelo conceptual integrante ... [nombre]
 
