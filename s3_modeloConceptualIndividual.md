@@ -19,3 +19,6 @@
 ### Modelo conceptual integrante 4 [Juan Esteban Cuellar]
 ![image](https://user-images.githubusercontent.com/78111224/186779895-e018b5a0-7eab-44f3-b2af-2cd280933951.png)
 
+### Modelo conceptual integrante 5 [Cristian Acuña]
+![Screenshot 2022-08-25 173133](https://user-images.githubusercontent.com/98497136/186780139-9269aa0c-dfb8-46fb-93db-3f61afa3ae11.png)
+
