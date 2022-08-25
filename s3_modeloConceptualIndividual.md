@@ -14,7 +14,6 @@
 
 
 ### Modelo conceptual integrante 3 [Mariana Ruiz Giraldo]
-![image](https://user-images.githubusercontent.com/85649102/186547272-f24fdb4f-957f-4529-b657-ca0139054d5f.png)
-
+![Diapositiva1](https://user-images.githubusercontent.com/85649102/186547598-c2716f46-d7aa-40d1-8d5c-298eebabcb00.JPG)
 
 ### Modelo conceptual integrante n [nombre]
