@@ -120,7 +120,7 @@
 |                           | Los resultados de busqueda deberan ser presentados en orden alfabetico. |
 |                           | Al dar click sobre una de las imagenes de los actores debe redirigirme a la paginade actor. |
 |                           |  En caso de que no se encuentren coincidencias con el nombre de actor introducido la pagina debera dar un mensaje claro de errror al usuario.                                 |                            
-| Mockup                    |![Desktop - 1 (2)](https://user-images.githubusercontent.com/69653221/185753586-df42227a-3025-4c26-b51a-5768b8fd0fac.png)|
+| Mockup                    |![Desktop - 1](https://user-images.githubusercontent.com/69653221/186981616-e5beca49-3dbe-49cb-afaf-57841bde944c.png)|
 | Revisión criterios INVEST |                                               |
 | Independiente                           | El Mockup se puede entender fácilmente y la idea de barra de búsqueda es bastante intuitiva. |
 | Negociable                            |Puede ser negociada a lo largo de la implementación de la aplicación, pues se pueden agregar nuevas cosas o se puede simplificar la visualización planteada.                                          |
