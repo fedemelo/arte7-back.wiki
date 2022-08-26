@@ -1,6 +1,6 @@
 # Modelo conceptual consolidado
 
-![Diagrama de clases UML - Arte7](https://user-images.githubusercontent.com/88688814/186793165-ba1a0ea6-c1ba-47c0-b5f0-9e00c3c0a3e6.jpeg)
+![Diagrama de clases UML - Arte7 (1)](https://user-images.githubusercontent.com/88688814/186977308-53b39ee7-14c0-427a-81ef-9230da2e3020.jpeg)
 
 ## Glosario de términos
 **Actor**: Clase que modela toda persona que haya actuado en al menos una película. Es una especialización de ***Persona***.
@@ -13,16 +13,10 @@
 
 **Película**: Clase que modela toda película cuya información estará en la aplicación web.
 
-***Persona***: Clase abstracta que modela toda persona que haya trabajado en la realización de una película. Es una generalización de **Actor** y de **Director**.
+***Trabajador***: Clase abstracta que modela toda persona que haya trabajado en la realización de una película. Es una generalización de **Actor** y de **Director**.
 
 **Plataforma**: Clase que modela toda plataforma de streaming en la cual se puede ver por lo menos una de las películas de aquellas en la aplicación web.
 
 **Premio**: Clase que modela todos los premios que hayan sido otorgados a cualquiera de las películas en la aplicación web. Es una especialización de ***Reconocimiento***.
 
 ***Reconocimiento***: Clase abstracta que modela todos los premios y todas las nominaciones a premio que ha tenido cualquier película de la aplicación web. Es una generalización de **Premio** y de **Nominación**.
-
-## Justificación de las asociaciones más importantes
-
-
-
-No tenemos preguntas para el docente. (Aún)
