@@ -83,8 +83,7 @@
 | Descripción               | Como cinéfilo quiero que al dar click en un director pueda conocer su nombre, su nacionalidad, su fecha de nacimiento,  ver su fotografía y una breve biografía en 280 caracteres o menos. |
 | Criterios de aceptación   | Todas las películas mostradas en el catalogo deben tener la opción de clickear el respectivo director,                                   |
 |                           | La información debe ser presentada de manera clara al usuario, con un buen contraste entre texto y fondo.                                  |
-| Mockup                    | ![image](https://user-images.githubusercontent.com/78111224/185771963-f3c00122-47bb-4467-95a3-ad9e5664c6e6.png)          |
-| Mockup (pagina director)                  |![image](https://user-images.githubusercontent.com/78111224/185771976-6a121206-85b6-490f-bacc-f5e913b84079.png)|
+| Mockup |![image](https://user-images.githubusercontent.com/78111224/185771976-6a121206-85b6-490f-bacc-f5e913b84079.png)|
 | Revisión criterios INVEST ||
 ||  Es `Independiente` debido a que en ninguna otra HU es posible ver información detallada de los directores. |
 | |  Es `Negociable` puesto que el lugar de ubicación de cada uno de los datos y la foto se puede poner en el lugar que mejor convenga.|
