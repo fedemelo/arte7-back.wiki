@@ -50,7 +50,7 @@
 |                           | En el listado de actores principales pueden aparecer tantos como haya en la película. Además, no es necesario que aparezca una foto de los actores en esta lista.|
 |                           | Las nominaciones y premios pueden aparecer en la misma lista siempre y cuando se indique para caso si fue un premio o una nominación.|
 |                           | Si la película no tiene un enlace al trailer en Youtube se debe informar al usuario de su inexistencia.|
-| Mockup (Detalle Película)                   | ![image](https://user-images.githubusercontent.com/85649102/185772299-cb8bd74f-409b-4f56-a926-fa5fc0f7e525.png)           |
+| Mockup (Detalle Película)                   | ![image](https://user-images.githubusercontent.com/85649102/186981179-742d4590-7655-429a-be00-1e592cd79d69.png)           |
 | Revisión criterios INVEST ||
 | `Independiente`| La HU se centra en la información particular de cada película. Únicamente necesita que el usuario pueda llegar a esta vista haciendo clic en una película desde otras vistas, por lo que su acoplamiento es bajo y no depende directamente de otras historias de usuario.|
 | `Negociable`| La forma en que se muestra la información de la película es negociable, al igual que lo es remover o añadir información mostrada. Por ejemplo, si se quiere incluir imágenes de los actores o el año en el que se ganó cierto premio. También son negociables qué premios serán incluidos. |
