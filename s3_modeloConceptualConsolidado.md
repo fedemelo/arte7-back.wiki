@@ -1,5 +1,4 @@
->Incluya acá el modelo conceptual consolidado.
+# Modelo conceptual consolidado
 
->Debe contener los conceptos relevantes del enunciado junto con las asociaciones y el glosario de términos.
+![Diagrama de clases UML - Arte7](https://user-images.githubusercontent.com/88688814/186793165-ba1a0ea6-c1ba-47c0-b5f0-9e00c3c0a3e6.jpeg)
 
->Agregue preguntas al profesor de su sección si hay elementos que aún no son claros.
