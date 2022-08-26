@@ -20,3 +20,8 @@
 **Premio**: Clase que modela todos los premios que hayan sido otorgados a cualquiera de las películas en la aplicación web. Es una especialización de ***Reconocimiento***.
 
 ***Reconocimiento***: Clase abstracta que modela todos los premios y todas las nominaciones a premio que ha tenido cualquier película de la aplicación web. Es una generalización de **Premio** y de **Nominación**.
+
+**Reseña**: Clase que modela un texto realizado por un usuario con longitud no mayor a 1000 caracteres que hace referencia a una película. Viene acompañada de una calificación desde una estrella a cinco estrellas otorgada por el usuario en alusión a la misma película.
+
+**Usuario**: Clase que modela todo usuario que esté registrado en la aplicación web.
+
