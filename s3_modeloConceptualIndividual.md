@@ -22,7 +22,7 @@
 ### Modelo conceptual de Cristian Acuña
 ![Screenshot 2022-08-25 173133](https://user-images.githubusercontent.com/98497136/186780139-9269aa0c-dfb8-46fb-93db-3f61afa3ae11.png)
 
-###Modelo conceptual de Juan Diego Ortega
+### Modelo conceptual de Juan Diego Ortega
 ![class-diagram](https://user-images.githubusercontent.com/69549283/186784342-89eb86bf-f50e-4d1e-be15-7f48ef260909.jpeg)
 
 
