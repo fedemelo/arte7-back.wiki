@@ -3,9 +3,9 @@
 ![Diagrama de clases UML - Arte7 (1)](https://user-images.githubusercontent.com/88688814/186977308-53b39ee7-14c0-427a-81ef-9230da2e3020.jpeg)
 
 ## Glosario de términos
-**Actor**: Clase que modela toda persona que haya actuado en al menos una película. Es una especialización de ***Persona***.
+**Actor**: Clase que modela toda persona que haya actuado en al menos una película. Es una especialización de ***Trabajador***.
 
-**Director**: Clase que modela toda persona que haya dirigido por lo menos una película. Es una especialización de ***Persona***.
+**Director**: Clase que modela toda persona que haya dirigido por lo menos una película. Es una especialización de ***Trabajador***.
 
 **Género**: Clase que modela las categorías en la que se clasifica una película según su trama, temática y formato.
 
