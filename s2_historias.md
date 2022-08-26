@@ -29,9 +29,7 @@
 |                           | En caso de no haber ninguna película, debe indicarse que hay 0 películas para mostrar. |
 |                           | La popularidad se medirá con un contador en las visitas de cada página del detalle de una película. Así, la película más popular es la que haya tenido más visitas en las últimas 24 horas. |
 | Mockup (Vista principal)                   | ![image](https://user-images.githubusercontent.com/85649102/185771521-183e86f0-5f47-4b4b-a716-01d6b8777836.png)          |
-| Mockup sin películas                       | 
-![image](https://user-images.githubusercontent.com/85649102/186982473-8f128473-4381-49ec-bb9d-1175223d1abc.png)
-|
+| Mockup (Vista principal)                   | ![image](https://user-images.githubusercontent.com/85649102/185771521-183e86f0-5f47-4b4b-a716-01d6b8777836.png)          |
 | Revisión criterios INVEST |                                               |
 | `Independiente`| La HU se centra en el listado de películas. Es independiente de las demás y no necesita tener implementada otra HU.|
 | `Negociable`| Los detalles que se muestran de cada película y la forma en que se muestran son negociables. Por ejemplo, si se quiere incluir la calificación o si se quiere mostrar solo el título en el idioma original. Por otro lado, la definición de popularidad también podría estar sujeta a cambios acordes al desarrollo del proyecto.|
