@@ -13,7 +13,7 @@
 
 **Película**: Clase que modela toda película cuya información estará en la aplicación web.
 
-***Trabajador***: Clase abstracta que modela toda persona que haya trabajado en la realización de una película. Es una generalización de **Actor** y de **Director**.
+***Trabajador***: Clase abstracta que modela una persona que haya trabajado en la realización de una película. Es una generalización de **Actor** y de **Director**.
 
 **Plataforma**: Clase que modela toda plataforma de streaming en la cual se puede ver por lo menos una de las películas de aquellas en la aplicación web.
 
