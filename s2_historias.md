@@ -6,8 +6,8 @@
 | ------ | ------------ | ------------ | ------------ |
 | HU_01  | Ver listado de películas | Mariana Ruiz |Federico Melo|
 | HU_02  | Consultar información sobre una película | Mariana Ruiz |Federico Melo|
-| HU_03  | Información de un actor| Frank Garcia| Mariana Ruiz |
-| HU_04  | Información de un director| Juan Cuellar| Juan Diego Ortega|
+| HU_03  | Consultar información de un actor| Frank Garcia| Mariana Ruiz |
+| HU_04  | Consultar información de un director| Juan Cuellar| Juan Diego Ortega|
 | HU_05  | Buscar película por título| Cristian Acuña|  Juan Cuellar|
 | HU_06  | Barra de búsqueda actores y directores| Frank Garcia| Mariana Ruiz |
 | HU_07  | Conocer películas con participación de actor| Federico Melo | Frank García|
@@ -80,7 +80,7 @@
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_04                                         |
-| Nombre                    | Información de un director                    |
+| Nombre                    | Consultar nformación de un director                    |
 | Descripción               | Como cinéfilo quiero que al dar click en un director pueda conocer su nombre, su nacionalidad, su fecha de nacimiento,  ver su fotografía y una breve biografía en 280 caracteres o menos. |
 | Criterios de aceptación   | Todas las películas mostradas en el catalogo deben tener la opción de clickear el respectivo director,                                   |
 |                           | La información debe ser presentada de manera clara al usuario, con un buen contraste entre texto y fondo.                                  |
@@ -114,7 +114,7 @@
 | Item                      | Detalle                                       |
 | ------------------------- | --------------------------------------------- |
 | Código                    | HU_06                                         |
-| Nombre                    | Barra de búsqueda actores y directores                                  |
+| Nombre                    | Buscar actores y directores por nombre                                 |
 | Descripción               | Yo como usuario quiero poder disponer de una  barra de búsqueda que me permita consultar actores y directores por su nombre para acceder fácilmente a su información. |
 | Criterios de aceptación   | Disponer de la barra de búsqueda en la interfaz de usuario.                                    |
 |                           | La interfaz de usuario debe poder arrojar resultados que concuerden con los parámetros de búsqueda, nombre.  |
