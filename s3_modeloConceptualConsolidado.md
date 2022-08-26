@@ -17,9 +17,9 @@
 
 **Plataforma**: Clase que modela toda plataforma de streaming en la cual se puede ver por lo menos una de las películas de aquellas en la aplicación web.
 
-**Premio**: Clase que modela todos los premios que hayan sido otorgados a cualquiera de las películas en la aplicación web. Es una especialización de ***Reconocimiento***.
+**Premio**: Clase que modela los premios que hayan sido otorgados a cualquiera de las películas en la aplicación web. Es una especialización de ***Reconocimiento***.
 
-***Reconocimiento***: Clase abstracta que modela todos los premios y todas las nominaciones a premio que ha tenido cualquier película de la aplicación web. Es una generalización de **Premio** y de **Nominación**.
+***Reconocimiento***: Clase abstracta que modela los premios y todas las nominaciones a premio que ha tenido cualquier película de la aplicación web. Es una generalización de **Premio** y de **Nominación**.
 
 **Reseña**: Clase que modela un texto realizado por un usuario con longitud no mayor a 1000 caracteres que hace referencia a una película. Viene acompañada de una calificación desde una estrella a cinco estrellas otorgada por el usuario en alusión a la misma película.
 
