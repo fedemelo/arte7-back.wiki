@@ -9,7 +9,7 @@
 | HU_03  | Consultar información de un actor| Frank Garcia| Mariana Ruiz |
 | HU_04  | Consultar información de un director| Juan Cuellar| Juan Diego Ortega|
 | HU_05  | Buscar película por título| Cristian Acuña|  Juan Cuellar|
-| HU_06  | Barra de búsqueda actores y directores| Frank Garcia| Mariana Ruiz |
+| HU_06  | Buscar actores y directores por nombre| Frank Garcia| Mariana Ruiz |
 | HU_07  | Conocer películas con participación de actor| Federico Melo | Frank García|
 | HU_08  | Conocer películas dirigidas por director| Cristian Acuña| Juan Cuellar|
 | HU_09  | Ver reseñas| Juan Diego Ortega| Cristian Acuña|
