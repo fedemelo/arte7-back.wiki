@@ -1,0 +1,1 @@
+Muy bien, están cada uno de los modelos individuales, el modelo consolidado y el video explicativo.
