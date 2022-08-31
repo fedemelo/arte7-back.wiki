@@ -1,1 +1,20 @@
-Muy bien, están cada uno de los modelos individuales, el modelo consolidado y el video explicativo.
+## Modelos Individuales
+
+| Estudiante | Cumple |
+| :---------: | :-------: |
+|Federico Melo Barrero|✔|
+|Mariana Ruiz Giraldo|✔|
+|Juan Esteban Cuellar Argotty|✔|
+|Frank Worman García Eslava|✔|
+|Juan Diego Ortega Medina|✔|
+|Cristian Bernardo Acuña Silva|✔|
+
+## Modelo Grupal
+
+| Criterio | Cumple |
+| :---------: | :-------: |
+|**Modelo grupal**|✔|
+|**Video explicativo**|✔|
+
+
+
