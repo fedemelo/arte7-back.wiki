@@ -13,6 +13,7 @@
 - [Modelo conceptual individual](s3_modeloConceptualIndividual)
 - [Modelo conceptual consolidado](s3_modeloConceptualConsolidado)
 - [Video explicando decisiones de diseño](s3_videoDecisiones)
+- [Retroalimentación](s3_retroalimentacion)
 
 ### Semana 4
 
