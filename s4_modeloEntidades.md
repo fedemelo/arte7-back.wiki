@@ -1,3 +1,3 @@
-> Incluya acá una captura de pantalla del modelo de entidades.
+Captura de pantalla del modelo de entidades:
 
-> Los extremos de las asociaciones debe contener una nota con la anotación TypeORM requerida.
+![Diagrama de clases UML - Arte7](https://user-images.githubusercontent.com/85649102/188228439-cd328569-cff1-4c2d-9e96-6cac64397249.jpeg)
