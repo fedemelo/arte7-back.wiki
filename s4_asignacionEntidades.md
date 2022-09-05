@@ -4,9 +4,9 @@
 
 | Nombre de la entidad o asociación | Responsable de la implementacíon | Observaciones |
 | --------------------------------- | -------------------------------- | ------------- |
-|UsuarioEntity|Cristian Acuña||
-|ResenhaEntity|Frank García||
-|GeneroEntity|Juan Diego Ortega|
-|PlataformaEntity|Juan Cuellar||
-|PeliculaEntity|Mariana Ruiz||
-|Clases abstractas y las que heredan de ellas|Federico Melo||
+|UsuarioEntity, sus atributos y las asociaciones que son atributos en dicha clase|Cristian Acuña||
+|ResenhaEntity, sus atributos y las asociaciones que son atributos en dicha clase||
+|GeneroEntity, sus atributos y las asociaciones que son atributos en dicha clase|Juan Diego Ortega|
+|PlataformaEntity, sus atributos y las asociaciones que son atributos en dicha clase|Juan Cuellar||
+|PeliculaEntity, sus atributos y las asociaciones que son atributos en dicha clase|Mariana Ruiz||
+|Clases abstractas y las que heredan de ellas, sus atributos y las asociaciones que son atributos en dichas clases|Federico Melo||
