@@ -5,7 +5,7 @@
 | Nombre de la entidad o asociación | Responsable de la implementacíon | Observaciones |
 | --------------------------------- | -------------------------------- | ------------- |
 |UsuarioEntity, sus atributos y las asociaciones que son atributos en dicha clase|Cristian Acuña||
-|ResenhaEntity, sus atributos y las asociaciones que son atributos en dicha clase||
+|ResenhaEntity, sus atributos y las asociaciones que son atributos en dicha clase|Frank García||
 |GeneroEntity, sus atributos y las asociaciones que son atributos en dicha clase|Juan Diego Ortega|
 |PlataformaEntity, sus atributos y las asociaciones que son atributos en dicha clase|Juan Cuellar||
 |PeliculaEntity, sus atributos y las asociaciones que son atributos en dicha clase|Mariana Ruiz||
