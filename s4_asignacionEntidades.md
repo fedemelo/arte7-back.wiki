@@ -9,4 +9,4 @@
 |GeneroEntity|Juan Diego Ortega|
 |PlataformaEntity|Juan Cuellar||
 |PeliculaEntity|Mariana Ruiz||
-|Clases abstractas|Federico Melo||
+|Clases abstractas y las que heredan de ellas|Federico Melo||
