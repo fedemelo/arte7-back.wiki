@@ -20,6 +20,7 @@
 - [Modelo de entidades](s4_modeloEntidades)
 - [Asignación de entidades y asociaciones para implementar](s4_asignacionEntidades)
 - [Release inicial iteración 1](s4_releaseIniciaIt1)
+- [Retroalimentación](s4_retroalimentacion)
 
 ### Semana 5
 
