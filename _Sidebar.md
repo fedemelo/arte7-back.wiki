@@ -33,7 +33,7 @@
 
 #### Semana 6
 
-- [Documentación operaciones POST y GET](s6_documentacionAPI)
+- [Modelo DTO](s6_modeloDTO)
 
 ---
 
