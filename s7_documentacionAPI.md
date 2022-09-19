@@ -1,1 +1,1 @@
-> Cada integrante debe incluir un enlace a la documentación de sus recursos y asociaciones
+> Cada integrante debe incluir acá un enlace a las colecciones (recursos y asociaciones) que documentó
