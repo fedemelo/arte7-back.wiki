@@ -34,7 +34,7 @@
 
 ### Semana 7
 
-- [Documentación operaciones PUT y DELETE](s7_documentacionAPI)
+- [Colecciones de Postman](s7_documentacionAPI)
 
 ### Semana 8
 
