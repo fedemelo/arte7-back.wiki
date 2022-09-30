@@ -12,19 +12,23 @@
 
 ### Reflexión Integrante 2
 
-...
+<table><tbody><tr><td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td><td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
 
-Incluya la reflexión del integrante 2 del equipo.
+<table><tbody><tr><td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td><td><strong>¿Por qué debo empezar hacer esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+
+<table><tbody><tr><td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td><td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+
+<table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
 
 ### Reflexión Integrante 3
 
-...
+<table><tbody><tr><td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td><td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
 
-Incluya la reflexión del integrante 3 del equipo
+<table><tbody><tr><td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td><td><strong>¿Por qué debo empezar hacer esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
 
-### Acciones concretas para la siguiente iteración
+<table><tbody><tr><td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td><td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
 
-Incluya acá el listado de acciones para la siguiente iteración.
+<table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
 
 ### Reflexión Integrante 4
 
@@ -35,3 +39,28 @@ Incluya acá el listado de acciones para la siguiente iteración.
 <table><tbody><tr><td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td><td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+
+### Reflexión Integrante 5
+
+<table><tbody><tr><td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td><td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+
+<table><tbody><tr><td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td><td><strong>¿Por qué debo empezar hacer esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+
+<table><tbody><tr><td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td><td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+
+<table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+
+### Reflexión Integrante 6
+
+<table><tbody><tr><td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td><td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+
+<table><tbody><tr><td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td><td><strong>¿Por qué debo empezar hacer esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+
+<table><tbody><tr><td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td><td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+
+<table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table>
+
+
+### Acciones concretas para la siguiente iteración
+
+Incluya acá el listado de acciones para la siguiente iteración.
