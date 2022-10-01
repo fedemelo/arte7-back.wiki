@@ -1,4 +1,4 @@
->Incluya acá, por cada integrante, la reflexión sobre el trabajo desarrollado en la iteración 1.
+Se incluye a continuación, por cada integrante, la reflexión sobre el trabajo desarrollado en la iteración 1.
 
 ### Reflexión Federico Melo Barrero
 
