@@ -62,6 +62,16 @@ Se incluye a continuación, por cada integrante, la reflexión sobre el trabajo 
 <table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td>Ayudar a hacer debug del código general.&nbsp;</td><td>Para que los errores que fueron cometidos en las semanas anteriores sean vistos a tiempo para que en posteriores implementaciones no sea más complejo subir código.&nbsp;</td><td>Reunirme con mis compañeros para poder hacer esto y revisar por mi cuenta sobre mi propio código cualquier pequeño error que se me pasará en la implementación.&nbsp;</td></tr></tbody></table>
 
 
+### Reflexión Grupal
+
+<table><tbody><tr><td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td><td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr><tr><td>COSA1&nbsp;</td><td>COSA2&nbsp;</td><td>COSA3&nbsp;</td></tr><tr><td>COSA1&nbsp;</td><td>COSA2&nbsp;</td><td>COSA3&nbsp;</td></tr><tr><td>COSA1&nbsp;</td><td>COSA2&nbsp;</td><td>COSA3&nbsp;</td></tr></tbody></table>
+
+<table><tbody><tr><td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td><td><strong>¿Por qué debo empezar a hacer esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td></tr><tr><td>COSA1&nbsp;</td><td>COSA2&nbsp;</td><td>COSA3&nbsp;</td></tr><tr><td>COSA1&nbsp;</td><td>COSA2&nbsp;</td><td>COSA3&nbsp;</td></tr><tr><td>COSA1&nbsp;</td><td>COSA2&nbsp;</td><td>COSA3&nbsp;</td></tr></tbody></table>
+
+<table><tbody><tr><td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td><td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td></tr><tr><td>COSA1&nbsp;</td><td>COSA2&nbsp;</td><td>COSA3&nbsp;</td></tr><tr><td>COSA1&nbsp;</td><td>COSA2&nbsp;</td><td>COSA3&nbsp;</td></tr><tr><td>COSA1&nbsp;</td><td>COSA2&nbsp;</td><td>COSA3&nbsp;</td></tr></tbody></table>
+
+<table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td>COSA1&nbsp;</td><td>COSA2&nbsp;</td><td>COSA3&nbsp;</td></tr><tr><td>COSA1&nbsp;</td><td>COSA2&nbsp;</td><td>COSA3&nbsp;</td></tr><tr><td>COSA1&nbsp;</td><td>COSA2&nbsp;</td><td>COSA3&nbsp;</td></tr></tbody></table>
+
 ### Acciones concretas para la siguiente iteración
 
 Incluya acá el listado de acciones para la siguiente iteración.
