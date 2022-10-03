@@ -89,4 +89,8 @@ La forma para lograrlo es conseguir alguna extensión de 'VSCODE' para ayudarme 
 
 ### Acciones concretas para la siguiente iteración
 
-Incluya acá el listado de acciones para la siguiente iteración.
+Las acciones concretas con las que el equipo se compromete para la el siguiente ciclo se exponen a continuación:
+
+- Se establecerá una dinámica de parejas de apoyo, en las que se forman pares entre los integrantes del grupo, y entre las dos personas de cada pareja se brindan apoyo, tanto durante la elaboración del código como en cualquier otro sentido que respecte al proyecto.
+
+
