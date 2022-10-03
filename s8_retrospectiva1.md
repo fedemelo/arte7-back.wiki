@@ -92,5 +92,8 @@ La forma para lograrlo es conseguir alguna extensión de 'VSCODE' para ayudarme 
 Las acciones concretas con las que el equipo se compromete para la el siguiente ciclo se exponen a continuación:
 
 - Se establecerá una dinámica de parejas de apoyo, en las que se forman pares entre los integrantes del grupo, y entre las dos personas de cada pareja se brindan apoyo, tanto durante la elaboración del código como en cualquier otro sentido que respecte al proyecto.
+Incluya acá el listado de acciones para la siguiente iteración.
+- Utilizar los laboratorios de los viernes para empezar a desarrollar nuestras partes asignadas para la semana
+- Establecer un limite de entrega interno para cada semana a las 11:59 de los sábados en donde el 90% del código debe estar terminado
 
 
