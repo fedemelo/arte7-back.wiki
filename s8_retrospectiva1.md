@@ -95,4 +95,7 @@ Las acciones concretas con las que el equipo se compromete para la el siguiente 
 - Utilizar los laboratorios de los viernes para empezar a desarrollar nuestras partes asignadas para la semana
 - Establecer un limite de entrega interno para cada semana a las 11:59 de los sábados en donde el 90% del código debe estar terminado
 
+### Presentación:
+
+https://www.canva.com/design/DAFOepB1sOc/eDMdSjPFnKlASiVT4yJMuw/edit?utm_content=DAFOepB1sOc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton 
 
