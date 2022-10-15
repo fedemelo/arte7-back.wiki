@@ -17,7 +17,7 @@
 
 ## Lista de reglas de funcionamiento el grupo
 
-# Reglas de funcionamiento del grupo
+### Reglas iniciales de funcionamiento del grupo
 Última versión, actualizada el 21 de septiembre del 2022.
 
 | Regla | Categoría\* | Descripción |
@@ -33,16 +33,17 @@
 |R9|Sesión de laboratorio|Cada integrante realizará el trabajo que le fue asignado principalmente durante la sesión de laboratorio de los días viernes, para que pueda ser auxiliado por el equipo. Si un integrante no puede asistir a una de las sesiones, se espera que cumpla con su trabajo de manera autónoma.|
 |R10|Reglamento|El presente reglamento está sujeto a modificación en el único caso en el que todos los miembros del grupo estén de acuerdo de manera unánime en reformar, añadir o modificar una regla. La última modificación unánime se realizó el 21 de septiembre del 2022.|
 
-### Reglas redefinidas o nuevas
+### Reglas nuevas o que fueron redefinidas
 
 Redefinir al menos 4 reglas del grupo más importantes, esto es, compromisos que todos van a cumplir para el ciclo
 | Regla | Categoría\* | Descripción |
 | ----- | ----------- | ----------- |
-|R1|Parejas de apoyo|             |
-|R2|Parejas de apoyo|             |
-|R3|Fecha límite de entrega interna|             |
-|R4||             |
+|R11|Parejas de apoyo|             |
+|R12|Parejas de apoyo|             |
+|R13|Fecha límite de entrega interna|             |
+|R14||             |
 
+Nótese que estas reglas se añaden a las iniciales. Todas las 14 reglas están vigentes.
 
 ## Lista de compromisos individuales
 
