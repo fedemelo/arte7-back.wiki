@@ -52,7 +52,7 @@ Definir al menos un compromiso individual diferente de los 4 anteriores (reglas 
 <ul>
     <li>Federico se compromete a anunciar los roles y la distribución del trabajo con al menos una semana de anticipación con respecto a la fecha límite de entrega interna del equipo, puesto que el semestre pasado en ocasiones anunció la distribución pocos días antes de la fecha de entrega. </li>
     <li>integrante_i se compromete a </li>
-    <li>integrante_i se compromete a </li>
+    <li>Juan Esteban se compromete a empezar las tareas asignadas con un buen tiempo de antelación a la fecha dada por el lider.</li>
     <li><b>EJEMPLO:</b> Juan Rulfo se compromete a no falta a clase dado que el ciclo 1 su inasistencia fue bastante alta.</li>
     <li><b>EJEMPLO:</b> Pedro Paramo se compromete a entregar las actividades en la semana que se planean dado que en el ciclo 1 sus entregas fueron siempre muy tarde. </li>
     <li><b>EJEMPLO:</b> Rosa Bolívar se compromete a verificar sus pruebas antes de subir al repo dado que en el ciclo 1 no lo hizo y se afectaron los datos de Jenkins. </li>
