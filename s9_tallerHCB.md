@@ -14,31 +14,31 @@
     <td><a href = https://github.com/fedemelo/Taller-HTML-CSS-y-Bootstrap>Repositorio</a></td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td> </td>
+    <td> Integrante i </td>
     <td> </td>
     <td> </td>
     <td> </td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-  </tr>
-  <tr>
-    <td> </td>
+    <td>Integrante i </td>
     <td> </td>
     <td> </td>
     <td> </td>
   </tr>
   <tr>
+    <td>Integrante i </td>
     <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td>Integrante i </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+  <tr>
+    <td> Integrante i</td>
     <td> </td>
     <td> </td>
     <td> </td>
