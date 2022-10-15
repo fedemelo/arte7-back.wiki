@@ -41,9 +41,9 @@ Redefinir al menos 4 reglas del equipo más importantes, esto es, compromisos qu
 |R11|Fecha límite de entrega interna|En vista de qué, a petición del curso, se decidió que la fecha límite de entrega para los hitos del curso esa ahora los días lunes a las 23:59 horas, el equipo decidió que la fecha límite de entrega interna del equipo, antes establecida para los días sábado a las 23:59 horas, no será modificada. esto se debe a que el equipo ha tenido un excelente funcionamiento hasta ahora implementando esa medida y tiene poco sentido cambiar algo que funciona tan bien.|
 |R12|Parejas de apoyo|Se realizará la asignación de parejas de apoyo al interior del equipo. Los seis integrantes del equipo estarán entonces divididos en tres grupos de a dos. El propósito de las parejas de apoyo es que se brinden ayuda entre sí en caso de que alguno de los dos tenga algún inconveniente y que se den ánimos mutuamente para seguir cumpliendo con las exigencias del curso.|
 |R13|Parejas de apoyo|Las parejas de apoyo podrán ser modificadas en caso de que alguno de los integrantes de la pareja de apoyo manifieste que su dinámica de trabajo ha empeorado con la medida. En ese caso, la modificación de las parejas de apoyo será realizada durante una reunión de equipo.|
-|R14||             |
+|R14|Modificación de código|Puede suceder que durante el proceso de realización del <i>front end</i> de la aplicación web, se vea la necesidad de realizar cambios en el <i>back end</i>. Teniendo en cuenta que el código del <i>back end</i> parece estar perfecto, con todos los recursos implementados y todas las pruebas ejecutando correctamente, se establece mediante esta regla que ningún integrante está autorizado a modificar el código del <i>back end</i> sin antes avisar explícitamente por el medio principal de comunicación del equipo y recibir aprobación unánime por parte de todos los integrantes.|
 
-Nótese que estas reglas se añaden a las iniciales. Todas las 14 reglas están vigentes.
+Reglas definidas el 15 de octubre de 2022. Nótese que estas reglas se añaden a las iniciales. Todas las 14 reglas están vigentes.
 
 ## Lista de compromisos individuales
 
@@ -53,7 +53,7 @@ Definir al menos un compromiso individual diferente de los 4 anteriores (reglas 
     <li>Federico se compromete a anunciar los roles y la distribución del trabajo con al menos una semana de anticipación con respecto a la fecha límite de entrega interna del equipo, puesto que el semestre pasado en ocasiones anunció la distribución pocos días antes de la fecha de entrega. </li>
     <li>integrante_i se compromete a </li>
     <li>integrante_i se compromete a </li>
-    <li>integrante_i se compromete a </li>
-    <li>integrante_i se compromete a </li>
-    <li>integrante_i se compromete a </li>
+    <li><b>EJEMPLO:</b> Juan Rulfo se compromete a no falta a clase dado que el ciclo 1 su inasistencia fue bastante alta.</li>
+    <li><b>EJEMPLO:</b> Pedro Paramo se compromete a entregar las actividades en la semana que se planean dado que en el ciclo 1 sus entregas fueron siempre muy tarde. </li>
+    <li><b>EJEMPLO:</b> Rosa Bolívar se compromete a verificar sus pruebas antes de subir al repo dado que en el ciclo 1 no lo hizo y se afectaron los datos de Jenkins. </li>
 </ul>
