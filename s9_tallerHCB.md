@@ -20,17 +20,18 @@
     <td> </td>
   </tr>
   <tr>
-    <td>Integrante i </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
-  </tr>
-  <tr>
     <td>Juan Esteban Cuellar</td>
     <td>j.cuellara</td>
     <td>iGotty</td>
     <td><a href = https://github.com/iGotty/TallerHTML_DSW_202014258>Repositorio</a></td>
   </tr>
+  <tr>
+    <td>Integrante i </td>
+    <td> </td>
+    <td> </td>
+    <td> </td>
+  </tr>
+
   <tr>
     <td>Integrante i </td>
     <td> </td>
