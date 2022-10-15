@@ -1,8 +1,8 @@
 # Lanzamiento del ciclo 2.
 
-1. Nombre del equipo: Arte7
-2. Nombre del líder: Federico Melo Barrero
-¿El líder es distinto al del ciclo 1? No
+1. Nombre del equipo: **Arte7**.
+2. Nombre del líder: Federico Melo Barrero.<br>
+¿El líder es distinto al del ciclo 1? No.
 
 ## Conformación
 
