@@ -54,7 +54,6 @@ Definir al menos un compromiso individual diferente de los 4 anteriores (reglas 
     <li>Mariana se compromete a preparar todas las clases con suficiente tiempo de antelación para poder resolver dudas durante las sesiones.</li>
     <li>Juan Esteban se compromete a empezar las tareas asignadas con un buen tiempo de antelación a la fecha dada por el líder.</li>
     <li> Frank Garcia se compromete a preparar las clases y empezar sus trabajos con antelación para así poder agilizar el proceso de desarrollo tanto de el trabajo asignado para el como, en medida de lo posible, el de sus compañeros de equipo</li>
-  
     <li> Cristian se compromete a iniciar a trabajar a un tiempo más oportuno y además habiendo revisado la documentación e información pertinente para poder trabajar de manera eficiente. </li>
     <li><b>EJEMPLO:</b> Rosa Bolívar se compromete a verificar sus pruebas antes de subir al repo dado que en el ciclo 1 no lo hizo y se afectaron los datos de Jenkins. </li>
 </ul>
