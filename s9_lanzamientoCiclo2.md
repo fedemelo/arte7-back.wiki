@@ -55,6 +55,6 @@ Definir al menos un compromiso individual diferente de los 4 anteriores (reglas 
     <li>Juan Esteban se compromete a empezar las tareas asignadas con un buen tiempo de antelación a la fecha dada por el líder.</li>
     <li> Frank Garcia se compromete a preparar las clases y empezar sus trabajos con antelación para así poder agilizar el proceso de desarrollo tanto de el trabajo asignado para el como, en medida de lo posible, el de sus compañeros de equipo</li>
     <li><b>EJEMPLO:</b> Juan Rulfo se compromete a no falta a clase dado que el ciclo 1 su inasistencia fue bastante alta.</li>
-    <li><b>EJEMPLO:</b> Pedro Paramo se compromete a entregar las actividades en la semana que se planean dado que en el ciclo 1 sus entregas fueron siempre muy tarde. </li>
+    <li> Cristian se compromete a iniciar a trabajar a un tiempo más oportuno y además habiendo revisado la documentación e información pertinente para poder trabajar de manera eficiente. </li>
     <li><b>EJEMPLO:</b> Rosa Bolívar se compromete a verificar sus pruebas antes de subir al repo dado que en el ciclo 1 no lo hizo y se afectaron los datos de Jenkins. </li>
 </ul>
