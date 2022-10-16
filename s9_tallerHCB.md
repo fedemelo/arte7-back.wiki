@@ -26,10 +26,10 @@
     <td><a href = https://github.com/iGotty/TallerHTML_DSW_202014258>Repositorio</a></td>
   </tr>
   <tr>
-    <td>Integrante i </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
+    <td>Frank Worman Garcia Eslava</td>
+    <td> fw.garcia</td>
+    <td> Worfran </td>
+    <td><a href = https://github.com/Worfran/Trabajo_hoja_personal.git>Repositorio</a> </td>
   </tr>
 
   <tr>
