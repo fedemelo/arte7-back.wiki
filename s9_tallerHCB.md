@@ -33,10 +33,10 @@
   </tr>
 
   <tr>
-    <td>Integrante i </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
+    <td>Juan Diego Ortega Medina </td>
+    <td>j.ortegam</td>
+    <td>Juanchix </td>
+    <td><a href="https://github.com/Juanchix/Tareas-y-Talleres.git">Repositorio<a/></td>
   </tr>
   <tr>
     <td> Integrante i</td>
