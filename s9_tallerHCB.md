@@ -14,10 +14,10 @@
     <td><a href = https://github.com/fedemelo/Taller-HTML-CSS-y-Bootstrap>Repositorio</a></td>
   </tr>
   <tr>
-    <td> Integrante i </td>
-    <td> </td>
-    <td> </td>
-    <td> </td>
+    <td>Mariana Ruiz Giraldo</td>
+    <td>m.ruizg</td>
+    <td>Marulix</td>
+    <td><a href =https://github.com/Marulix/TallerHTML_Bootstrap.git>Repositorio</a></td>
   </tr>
   <tr>
     <td>Juan Esteban Cuellar</td>
