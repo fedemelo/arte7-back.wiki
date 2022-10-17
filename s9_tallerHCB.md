@@ -39,9 +39,9 @@
     <td><a href="https://github.com/Juanchix/Tareas-y-Talleres.git">Repositorio<a/></td>
   </tr>
   <tr>
-    <td> Integrante i</td>
-    <td> </td>
-    <td> </td>
+    <td> Cristian Acuña</td>
+    <td> cb.acuna</td>
+    <td> cracsi</td>
     <td> </td>
   </tr>
 </table>
