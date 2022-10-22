@@ -11,7 +11,7 @@
     <td>Federico Melo Barrero</td>
     <td>f.melo</td>
     <td>fedemelo</td>
-    <td><a target="_blank" href=https://github.com/fedemelo/Taller-TypeScript-1>Repositorio</a></td>
+    <td><a href=https://github.com/fedemelo/Taller-TypeScript-1 target="_blank">Repositorio</a></td>
   </tr>
   <tr>
     <td>Mariana Ruiz Giraldo</td>
