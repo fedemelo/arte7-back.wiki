@@ -23,7 +23,7 @@
     <td>Juan Esteban Cuellar</td>
     <td>j.cuellara</td>
     <td>iGotty</td>
-    <td>Repositorio</td>
+    <td><a href=https://github.com/iGotty/Talleres_TypeScript_202014258>Repositorio</a></td>
   </tr>
   <tr>
     <td>Frank Worman Garcia Eslava</td>
