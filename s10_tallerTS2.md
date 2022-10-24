@@ -17,7 +17,7 @@
     <td>Mariana Ruiz Giraldo</td>
     <td>m.ruizg</td>
     <td>Marulix</td>
-    <td>Repositorio</td>
+    <td><a href=https://github.com/Marulix/Taller2_TypeScript.git>Repositorio</a></td>
   </tr>
   <tr>
     <td>Juan Esteban Cuellar</td>
