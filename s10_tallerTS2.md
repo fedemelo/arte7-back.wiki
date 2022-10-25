@@ -41,6 +41,6 @@
     <td> Cristian Acuña</td>
     <td> cb.acuna</td>
     <td> cracsi</td>
-    <td>Repositorio</td>
+    <td><a href=https://github.com/cracsi/tallertypescript2> Repositorio </a></td>
   </tr>
 </table>
