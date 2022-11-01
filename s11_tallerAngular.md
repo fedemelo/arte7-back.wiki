@@ -35,7 +35,7 @@
     <td>Juan Diego Ortega Medina </td>
     <td>j.ortegam</td>
     <td>Juanchix </td>
-    <td>...</td>
+    <td><a href="https://github.com/Juanchix/Tareas-y-Talleres/tree/main/Talleres%20Angular">Repositorio</a></td>
   </tr>
   <tr>
     <td> Cristian Acuña</td>
