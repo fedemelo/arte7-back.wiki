@@ -17,7 +17,7 @@
     <td>Mariana Ruiz Giraldo</td>
     <td>m.ruizg</td>
     <td>Marulix</td>
-    <td>...</td>
+    <td><a href=https://github.com/Marulix/Taller1_Angular.git>Repositorio</a></td>
   </tr>
   <tr>
     <td>Juan Esteban Cuellar</td>
