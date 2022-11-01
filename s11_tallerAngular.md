@@ -29,7 +29,7 @@
     <td>Frank Worman Garcia Eslava</td>
     <td> fw.garcia</td>
     <td> Worfran </td>
-    <td><a href=https://github.com/Worfran/Trabajo_hoja_personal.git>Repositorio</a></td>
+    <td><a href=https://github.com/Worfran/tallerangular.git>Repositorio</a></td>
   </tr>
   <tr>
     <td>Juan Diego Ortega Medina </td>
