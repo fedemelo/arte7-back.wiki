@@ -23,7 +23,7 @@
     <td>Juan Esteban Cuellar</td>
     <td>j.cuellara</td>
     <td>iGotty</td>
-    <td>...</td>
+    <td><a href=https://github.com/iGotty/Taller_Angular_20201425>Repositorio</a></td>
   </tr>
   <tr>
     <td>Frank Worman Garcia Eslava</td>
