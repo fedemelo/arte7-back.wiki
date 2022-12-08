@@ -43,8 +43,8 @@ Se incluye a continuación, por cada integrante, la reflexión sobre el trabajo 
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Debo mejorar mi logica de programación</td><td>En ocaciones, solía trabarme en problemas que realmente no eran de codificación, sino de lógica. Así que al tratar de darle cierta solución a un problema, lo que hacia era enredarme sin necesidad</td><td>Hay un montón de sitios web que ayudan a entrenar esta logica. No me vendría mal entrenar en alguno de estos sitios</td></tr>
+<tr><td>Debo mejorar mis "skills" en programación web</td><td>Al escribir este "IMPROVE", pensé directamente en TS/JS. Son lenguajes que me han constado entender. En general, se me hizo mas sencillo entender el back, por lo que la parte del front quedó algo floja</td><td>Así que para mejorar en estos lenguajes, tampoco me vendria mal realizar un par de cursos en linea especializados en TS y JS, para así poder entender del todo estos lenguajes</td></tr>
 </tbody></table>
 
 ### Reflexión Juan Esteban Cuellar
