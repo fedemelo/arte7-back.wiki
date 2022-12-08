@@ -27,9 +27,8 @@ Se incluye a continuación, por cada integrante, la reflexión sobre el trabajo 
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td><td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Debo dejar de aplazar cosas para último momento o hacerlas a las carreras</td><td>Quiero dejar de procastinar porque el hacerlo solo me ha traido malas experiencias y momentos de estres que perfectamente se pueden evitar. Ahora, es más serio al ser un trabajo de equipo, ya que los demas dependen directamente de lo que yo haga o deje de hacer</td><td>Planificar de manera realista mis labores y tareas (no idealisando que las haré al último día) y comenzar trabajando esn estas desde el dia que son asignadas, para evitar alargues</td></tr>
+<tr><td>Debo dejar de esperar a que los demas resuelvan "por mi"</td><td>Si bien en un equipo el apoyo entre integrantes es fundamental, no se debe esperar que el otro me haga. En un par ocasiones, hize mi parte y simplmenete me quedaba en una actitud pasiva, esperando a que magicamente se solucionasen los problemas. Quiero dejar de ser "pasivo" porque realmente soy yo quien pierde la oportunidad de reforzar o incluso aprender cosas nuevas al momento de solucionar evetuales errores</td><td>Repasar semanalmente los contenidos del curso/clase para asi tener el conocimiento o herramientas para poder enfrentar problemas yo solo, proponiendo soluciones sin esperar a nadie</td></tr>
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td><td><strong>¿Por qué debo empezar hacer esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
