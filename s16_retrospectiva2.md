@@ -104,36 +104,36 @@ Se incluye a continuación, por cada integrante, la reflexión sobre el trabajo 
 <table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td>Debo fijarme en los code smells a la hora de programar. &nbsp;</td><td>Debo fijarme más en los code smells porque no quiero aumentar la deuda técnica que logramos reducir a 0.&nbsp;</td><td>Utilizar SonarLint para estar pendiente de todos los code smells que pueda marcar&nbsp;</td></tr><tr><td>Debo planear mejor lo que debo hacer cada semana en GitHub&nbsp;</td><td>Porque esto me ayuda a organizar mejor mi tiempo para poder hacer el mejor trabajo posible. &nbsp;</td><td> &nbsp;</td></tr></tbody></table>
 
 
-### Retrospectiva integrante 5
+### Retrospectiva Cristian Acuña
 
 <table><tbody><tr><td><strong>Pregunta</strong></td><td><strong>Calificación</strong></td></tr>
-<tr><td>Mi disponibilidad durante el ciclo para atender las tareas del proyecto fue (califique de 1 a 5 donde 5 corresponde a una alta disponibilidad)</td><td>Calificación</td></tr>
-<tr><td>Mi contribución al trabajo del equipo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a un desempeño superior)</td><td>Calificación</td></tr>
-<tr><td>La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad)</td><td>Calificación</td></tr>
-<tr><td>Durante el ciclo, me ocupe de realizar la planeación y ejecución de  las actividades semana a semana y de registrarlas en teamwork (califique de 1 a 5 donde 5 corresponde a una alta ocupación)</td><td>Calificación</td></tr>
+<tr><td>Mi disponibilidad durante el ciclo para atender las tareas del proyecto fue (califique de 1 a 5 donde 5 corresponde a una alta disponibilidad)</td><td>4.9</td></tr>
+<tr><td>Mi contribución al trabajo del equipo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a un desempeño superior)</td><td>4.9</td></tr>
+<tr><td>La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad)</td><td>4.89</td></tr>
+<tr><td>Durante el ciclo, me ocupe de realizar la planeación y ejecución de  las actividades semana a semana y de registrarlas en teamwork (califique de 1 a 5 donde 5 corresponde a una alta ocupación)</td><td>4.9</td></tr>
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td><td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Debo dejar de procrastinar </td><td>Gracias a la procrastinación pierdo muco tiempo. Me demoro más en realizar el trabajo propuesto y me desgasto más física y mentalmente en cosas que incialmente podrían haber sido más rápidas y menos desgastantes.</td><td>El compromiso es poner un temporizador por cada tarea, si es una tarea muy larga se puede partir en mini tareas para que no quede una carga continua tan grande. </td></tr>
+<tr><td>Debo dejar de crear módulos de Angular de una manera desorganizada y sin anotar el propósito e intención de cada módulo</td><td>Al no organizar bien la creación de estos archivos, despues es n desorden gigante, pues los componentes y módulos no funcionan bien, por lo que pierdo más tiempo arregládolos y entendiendo que hace cada cosa por lo que pierdo mucho tiempo y desgaste.</td><td>El compromiso es hacer un diagrama o al menos llevar un registro de los componentes creados y los modulos y todos los elemenrot importantes en Angular para tener así una mejor organizacion y de este modo ahorrar desgaste y tiempo.</td></tr>
 <tr><td></td><td></td><td></td></tr>
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td><td><strong>¿Por qué debo empezar hacer esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td> Debp empezar a revisar el html más a menudo</td><td>En el momento de crear y usar componentes y módulos en angular, debo revisar más a menudo el estado del html debido a que de esta manera puedo revisar si el código que se está realizando efectivamente concuerda con los mocckups o idea de como se quiere que se vea la página.</td><td>La mejor manera de hacer esto es estar consciente de la revisión y revisar dicha revisión a menudo o cuando se haga un avance importante en los archivos</td></tr>
+<tr><td>Debo empezar a llevar una bitácora o alguna especie de anotaciones para saber que componentes y modulos estoy creando</td><td>De este modo se trabaja de una manera mucho más sencilla debido a que se sabe exactamente lo que hace cada componente creado y su función para que al momento de correr la aplicación no haya ningun error o falla</td><td>Lo que me podría ayudar a cmplir con esta tarea es llevar una bitácora del código realizado en la aplicación de modo que al momento de crear algun coimponente o modulo este quede registrado y de esta manera el trabajo sea mas eficiente y la aplicacion no tenga ninugna falla por errores de creacion o relacion de componentes o modulos</td></tr>
 <tr><td></td><td></td><td></td></tr>
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td><td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Debo seguir revisando las guías porporcionadas por los profesores y el equipo docente</td><td>Me gustaría seguir haciendolo debido a que las guias de los docente están muy completas y son muy utiles al momento que se presenta un error para entender por que esta ocurrienbdo y corregirlo.</td><td>La mejor accion para seguir cumpliendo esto es tener siempre a la mano la guía del trabajo de los profesores para de esta manera poder acceder a la información facilmente</td></tr>
+<tr><td>Me gustaría seguir teniendo el mismo compromiso que he tenido en el momento de trabajar</td><td>A pesar de que nbo trabaje de la manera más óptima, si le dedique bastantetiempo y esfuerzo al proyecto. Como resultado de esto se cumplieron todas las metas establecidas, lo cual evidencia mi compromiso y dedicacion en el proyecto </td><td>La mejor forma de seguir teniendo el mismo nivel de compromiso es seguir teabajajando con el mismo nivel de compromiso e incluso realizando cambios para hacer el trabajao mas eficiente.</td></tr>
 <tr><td></td><td></td><td></td></tr>
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Debo tener un mejor dominio de la documentacion y las herramientas de angular</td><td>El trabajar en angular es muy importante saber sobre varios conceptos como HTML, typeScript, javaScript por lo que es de suma importancia y utilidad tener muy clara la documentacion de estos lenguajes y herramientas que se usan en engular</td><td>Para mejorar esto podría revisar de una manera más minuciosa y juiciosa la documentacion de los lenguajes y herramientas que seran utilizadas a lo largo del proycto.</td></tr>
+<tr><td>Debo mejorar en la organizacion de mi codigo</td><td>Es importante que la organizacion del codigo sea clara, que las variables tengan nombre significativos, debido a que así el trabajo es mas eficiente y es mas facil orgnizarse para leer entender y modificar el codigo que se esta rrealizando</td><td>El compromiso podria ser siempre recordar que la mejor manera de tener unacodigo claro facil de entender y modificar es ser organizado para que no se compliquen las cosas despues, al momento de releer revisar omodificar el codigo</td></tr>
 </tbody></table>
 
 
