@@ -38,9 +38,8 @@ Se incluye a continuación, por cada integrante, la reflexión sobre el trabajo 
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td><td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Debo mantener la comunicación constante con los miembros y lider del equipo</td><td>Mantener la comunicacion, asi no sea para asuntos urgentes, es bueno para estar al continuo del proyecto o estar al dia con todo lo que concierne al proyecto, de modo tal de que si se comunica o se esta atento, se puede colaborar con alguna labor o deber para facilitar el trabajo porpio o de alguien más</td><td>Con la simple acción de saludar y preguntar por algún canal de comunicació por el estado del proyecto, se puede mantener una comuniacion constante y actualizada</td></tr>
+<tr><td>Debo mantener una actitud dispuesta y positiva</td><td>Realmente me gusta ser esa persona del equipo que procura mantener un ambiente lindo y de confianza entre los demas miebmros. Se me facilita mantener una buena vibra a la hora de laborar sin cruzar la linea del ridiculo o de la distracción</td><td>Hablar con todos, saludar, hacer un chiste flojo, estar al tanto del proyecto y ayudar en lo que figure</td></tr>
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr><tr><td></td><td></td><td></td></tr>
