@@ -20,10 +20,10 @@ Se incluye a continuación, por cada integrante, la reflexión sobre el trabajo 
 ### Retrospectiva Juan Diego Ortega
 
 <table><tbody><tr><td><strong>Pregunta</strong></td><td><strong>Calificación</strong></td></tr>
-<tr><td>Mi disponibilidad durante el ciclo para atender las tareas del proyecto fue (califique de 1 a 5 donde 5 corresponde a una alta disponibilidad)</td><td>Calificación</td></tr>
-<tr><td>Mi contribución al trabajo del equipo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a un desempeño superior)</td><td>Calificación</td></tr>
-<tr><td>La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad)</td><td>Calificación</td></tr>
-<tr><td>Durante el ciclo, me ocupe de realizar la planeación y ejecución de  las actividades semana a semana y de registrarlas en teamwork (califique de 1 a 5 donde 5 corresponde a una alta ocupación)</td><td>Calificación</td></tr>
+<tr><td>Mi disponibilidad durante el ciclo para atender las tareas del proyecto fue (califique de 1 a 5 donde 5 corresponde a una alta disponibilidad)</td><td>5</td></tr>
+<tr><td>Mi contribución al trabajo del equipo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a un desempeño superior)</td><td>4</td></tr>
+<tr><td>La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad)</td><td>4.5</td></tr>
+<tr><td>Durante el ciclo, me ocupe de realizar la planeación y ejecución de  las actividades semana a semana y de registrarlas en teamwork (califique de 1 a 5 donde 5 corresponde a una alta ocupación)</td><td>5</td></tr>
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td><td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr>
