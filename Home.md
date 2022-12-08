@@ -80,4 +80,5 @@
 ## Semana 16
 
 - [Release final](s16_releaseFinal)
+- [Presentación final](s16_presentacionFinal)
 - [Retrospectiva iteración 2](s16_retrospectiva2)
