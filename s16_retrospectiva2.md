@@ -183,4 +183,5 @@ Se incluye a continuación, por cada integrante, la reflexión sobre el trabajo 
 Las acciones concretas con las que el equipo se compromete para el siguiente ciclo se exponen a continuación:
 
 - El equipo se compromete a mantener la excelente dinámica de trabajo que demostró durante todo el semestre.
+- EL equipo mantendrá la política de no realizar push directamente en la rama master: siempre antes se realiza commit y push en la rama personal y posteriormente se hace merge con develop, para luego sí actualizar master.
 - No hay siguiente ciclo.
