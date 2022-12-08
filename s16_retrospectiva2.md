@@ -10,7 +10,6 @@ Se incluye a continuación, por cada integrante, la reflexión sobre el trabajo 
 </tbody></table>
 
 table><tbody><tr><td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td><td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr>
-
 <tr><td>Debo dejar de añadir estilos directamente en el código HTML.</td>
 <td>La buena práctica de programación indica que es preferible añadir los estilos en el archivo CSS en lugar de añadir los de forma directa en el archivo HTML, pues de esa manera se respeta que el archivo HTML dicte únicamente el contenido y la estructura de la vista, mientras que el archivo CSS dicte por completo el formato y los estilos.</td>
 <td>Un compromiso que me ayudaría a dejar de escribir estilos en HTML es asegurarme de no utilizar el atributo styles en ninguna etiqueta.</td></tr>
