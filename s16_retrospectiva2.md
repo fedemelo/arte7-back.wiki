@@ -137,37 +137,33 @@ Se incluye a continuación, por cada integrante, la reflexión sobre el trabajo 
 </tbody></table>
 
 
-### Retrospectiva integrante 6
+### Retrospectiva FRanksito
 
 <table><tbody><tr><td><strong>Pregunta</strong></td><td><strong>Calificación</strong></td></tr>
-<tr><td>Mi disponibilidad durante el ciclo para atender las tareas del proyecto fue (califique de 1 a 5 donde 5 corresponde a una alta disponibilidad)</td><td>Calificación</td></tr>
-<tr><td>Mi contribución al trabajo del equipo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a un desempeño superior)</td><td>Calificación</td></tr>
-<tr><td>La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad)</td><td>Calificación</td></tr>
-<tr><td>Durante el ciclo, me ocupe de realizar la planeación y ejecución de  las actividades semana a semana y de registrarlas en teamwork (califique de 1 a 5 donde 5 corresponde a una alta ocupación)</td><td>Calificación</td></tr>
+<tr><td>Mi disponibilidad durante el ciclo para atender las tareas del proyecto fue (califique de 1 a 5 donde 5 corresponde a una alta disponibilidad)</td><td>3</td></tr>
+<tr><td>Mi contribución al trabajo del equipo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a un desempeño superior)</td><td>3</td></tr>
+<tr><td>La calidad de mi trabajo en este ciclo fue (califique de 1 a 5 donde 5 corresponde a una alta calidad)</td><td>3</td></tr>
+<tr><td>Durante el ciclo, me ocupe de realizar la planeación y ejecución de  las actividades semana a semana y de registrarlas en teamwork (califique de 1 a 5 donde 5 corresponde a una alta ocupación)</td><td>3</td></tr>
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo dejar de hacer? (DROP)</strong>&nbsp;</td><td><strong>¿Por qué quiero dejar de hacerlo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?</strong>&nbsp;</td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Debo estar mas comprometido con el front </td><td>Para que el trabajo se mas eficeinte en el grupo y poder cumplir con mostrar un front que sea esteticamente amable con el usuario </td><td> Puedo buscar ejemplos de otras paginas que tenga un proposito similar a la aplicacion en la que estamos trabajando</td></tr>
+<tr><td>Debo estar pendiente de lo que mi grupo esta comunicando en los distintos canales que tenemos disponibles</td><td>Porque de esta manera puedo estar pendiente de las acciones que esta tomando mi grupo y como puedo coordinarme con mi grupo en los distintos inconvenientes que pudieron surgir durante la implementacion </td><td>Destacar los mensajes de mi grupo en los distintos canales de comunicacion internos</td></tr>
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo empezar hacer? (ADD)</strong>&nbsp;</td><td><strong>¿Por qué debo empezar hacer esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?</strong>&nbsp;</td>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Debo empezar a colborar más con mis compañeros sobre todo cuando tienen dudas o estan muy cargados de trabja</td><td>Para reducir la carga acedmica de mis otros compañeros y que de esta manera se peudan cumplir las metas internas en los tiempos dados. Con esto el equipo podria tener una mejor sinergia y conseguir objetivos más grandes y ambiciosos</td><td>Resaltar un tiempo entre semana en el cual pueda reunirme con aquellos compañeros que necesiten ayuda para completar todas las tareas asignadas a ellos.</td></tr>
+<tr><td>Debo empezar a realizar anotaciones en el codigo</td><td> Esto para que cuando se realicen merge y dada la existencia de un merge conflict mis compañeros puedan entender que partes de codigo son fundamentales para las implementaciones que he realizado y de esta manera no tener que volver a implementar codigo que funcionaba perfectamente</td><td>Una vez termine de hacer una implementacion destinar el tiempo necesario para realizar la documentacion del codigo que estoy subiendo</td></tr>
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo seguir haciendo? (KEEP)</strong>&nbsp;</td><td><strong>¿Por qué quiero seguir haciéndolo?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?</strong>&nbsp;</td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Entregar mis trabajos dentro del tiempo establecido internaente</td><td>Porque de esta manera el trabajo de cada uno de los integrantes especialmente el del lider se hace más ligero y no tiene que estar preocupado por no alcanzar a cumplir con los tiempos de entregas estipulados en la clase</td><td>Utilizado el metodo de estudio y trabajo que he usado a lo largo del semestre, es decir destinar tiempo dentro de semana y los fines de semana para adelantar mis implementaciones</td></tr>
+<tr><td>Comunicar al lider cuando he terminado mi trabajo</td><td> Para que el lider pueda estar coordinado con todo aquello que se esta entregando en los tiempos estipulados </td><td> Cada que realizo el commit donde entrego en mi trabajo asignado escribo por los canales sobre la entrega de mi trabajo</td></tr>
 </tbody></table>
 
 <table><tbody><tr><td><strong>¿Qué debo hacer mejor? (IMPROVE)</strong>&nbsp;</td><td><strong>¿Por qué debo hacer más de esto?</strong>&nbsp;</td><td><strong>¿Qué acciones o compromisos me ayudarían a hacer más de esto?</strong>&nbsp;</td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Seguir las normativas generales de implementacion de codigo</td><td>Con esto hace referencia a la forma en la que las variables, clases y demas parametros dentro de la implementacion son nombrados, por ejemplo no llamar al archivo de las clases (clas.ts) con su primer nombre en mayuscula y este tipo de normativas generales de implementacion</td><td>Revisar más detenidamente los tutoriales que se nos ofrecen y estar más pendiente de lo que estoy implementando</td></tr>
+<tr><td>Subir codigos mucho más legibles y entendibles</td><td>Esto viene de la mano con la propuesta de comentar el condigo, ya que con estas acciones si un compañero quiere realizar modificaciones sobre lo que implemente podra realizarlo de manera mucho más eficeinte y sencilla</td><td> Mejorar aquellas normativas simples de programacion como la identacion, el nombramiento de variables y funciones</td></tr>
 </tbody></table>
 
 
